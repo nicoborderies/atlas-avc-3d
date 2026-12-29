@@ -1,0 +1,915 @@
+{
+"avertissement": {
+"fr": "Tableaux cliniques construits pour l'enseignement. Ils ne correspondent pas aux patients dont les images sont montrées dans cette app, ni à aucun patient réel. Un même tableau peut avoir plusieurs localisations : seule l'imagerie tranche. Le langage est supposé à gauche.",
+"en": "Clinical pictures written for teaching. They do not describe the patients whose images are shown in this app, or any real patient. One picture can have several locations: only imaging can decide. Language is assumed to be on the left."
+},
+"scenarios": [
+{
+"id": "S01",
+"fr": "Ptosis et œil droit dévié en dehors, hémiparésie gauche.",
+"en": "Right ptosis with the right eye turned outwards, left hemiparesis.",
+"reponse": [
+22
+],
+"alternatives": [
+26
+],
+"explication": {
+"fr": "Syndrome de Weber : pédoncule cérébral droit et fibres du III. La lésion est du côté de l'œil atteint.",
+"en": "Weber syndrome: right cerebral peduncle and third nerve fibres. The lesion is on the side of the affected eye."
+},
+"niveau": 1,
+"refs": [
+"kumral2002_591"
+]
+},
+{
+"id": "S02",
+"fr": "Hémiplégie, hémianesthésie et hémianopsie droites, aphasie globale, somnolence.",
+"en": "Right hemiplegia, hemisensory loss and hemianopia, global aphasia, drowsiness.",
+"reponse": [
+5,
+7,
+9,
+11,
+13,
+15
+],
+"alternatives": [],
+"explication": {
+"fr": "Infarctus étendu de l'ACM gauche, profond et superficiel. Risque d'œdème malin : surveiller la vigilance.",
+"en": "Large left MCA infarct, deep and superficial. Risk of malignant oedema: monitor consciousness."
+},
+"niveau": 1,
+"refs": [
+"heinsius1998_351"
+]
+},
+{
+"id": "S03",
+"fr": "Hémianopsie latérale homonyme gauche isolée ; le patient se plaint de sa vision.",
+"en": "Isolated left homonymous hemianopia; the patient complains of poor vision.",
+"reponse": [
+20
+],
+"alternatives": [
+14
+],
+"explication": {
+"fr": "Cortex visuel droit. Le trouble visuel est le signe principal des infarctus superficiels de l'ACP.",
+"en": "Right visual cortex. A visual field defect is the main sign of superficial PCA infarcts."
+},
+"niveau": 1,
+"refs": [
+"kumral2004_825",
+"cals2002_669"
+]
+},
+{
+"id": "S04",
+"fr": "Hémiparésie droite égale à la face, au bras et à la jambe, sans autre signe.",
+"en": "Right hemiparesis, equal in face, arm and leg, with no other sign.",
+"reponse": [
+5
+],
+"alternatives": [
+33,
+25
+],
+"explication": {
+"fr": "Déficit moteur pur : corona radiata ou capsule interne gauche, mais aussi pont gauche. La clinique seule ne tranche pas.",
+"en": "Pure motor stroke: left corona radiata or internal capsule, but also left pons. Clinical signs alone cannot decide."
+},
+"niveau": 1,
+"refs": [
+"schonewille1999_908"
+]
+},
+{
+"id": "S05",
+"fr": "Ataxie des membres droits, douleur et température non senties à gauche, face comprise.",
+"en": "Right limb ataxia, loss of pain and temperature sensation on the left, including the face.",
+"reponse": [
+28
+],
+"alternatives": [
+26
+],
+"explication": {
+"fr": "Forme classique de l'atteinte de la cérébelleuse supérieure droite, avec le tegmentum du pont. Rare : 1 cas sur 33 dans une série anatomique.",
+"en": "Classic form of right superior cerebellar artery infarction, including the pontine tegmentum. Rare: 1 of 33 cases in a pathological series."
+},
+"niveau": 3,
+"refs": [
+"amarenco1990_223"
+]
+},
+{
+"id": "S06",
+"fr": "Vertige, dysphagie, myosis et ptosis droits, température non sentie à la face droite et au corps gauche.",
+"en": "Vertigo, dysphagia, right miosis and ptosis, thermal loss on the right face and left body.",
+"reponse": [
+26
+],
+"alternatives": [
+30
+],
+"explication": {
+"fr": "Syndrome de Wallenberg : bulbe latéral droit, classé dans le tronc cérébral sur cette carte. L'artère vertébrale est plus souvent en cause que la PICA.",
+"en": "Wallenberg syndrome: right lateral medulla, shown as brainstem on this map. The vertebral artery is involved more often than the PICA."
+},
+"niveau": 1,
+"refs": [
+"kim2003_095",
+"kim1994_356"
+]
+},
+{
+"id": "S07",
+"fr": "Hémiplégie et hémianopsie gauches, négligence, yeux déviés à droite, somnolence.",
+"en": "Left hemiplegia and hemianopia, neglect, eyes deviated to the right, drowsiness.",
+"reponse": [
+6,
+8,
+10,
+12,
+14,
+16
+],
+"alternatives": [],
+"explication": {
+"fr": "Infarctus étendu de l'ACM droite, profond et superficiel. Risque d'œdème malin : surveiller la vigilance.",
+"en": "Large right MCA infarct, deep and superficial. Risk of malignant oedema: monitor consciousness."
+},
+"niveau": 1,
+"refs": [
+"heinsius1998_351",
+"singer2006_621"
+]
+},
+{
+"id": "S08",
+"fr": "Regard vers la droite impossible ; vers la gauche, seul l'œil gauche bouge.",
+"en": "Cannot look to the right; on looking to the left, only the left eye moves.",
+"reponse": [
+26
+],
+"alternatives": [],
+"explication": {
+"fr": "Syndrome « un et demi » : pont droit, noyau du VI et faisceau longitudinal médial.",
+"en": "One-and-a-half syndrome: right pons, sixth nerve nucleus and medial longitudinal fasciculus."
+},
+"niveau": 3,
+"refs": [
+"wall1983_820",
+"deseze1999_768"
+]
+},
+{
+"id": "S09",
+"fr": "Déficit moteur de la jambe droite, mutisme puis langage réduit, répétition préservée.",
+"en": "Right leg weakness, mutism then sparse speech, preserved repetition.",
+"reponse": [
+1
+],
+"alternatives": [],
+"explication": {
+"fr": "ACA gauche : cortex moteur de la jambe et aire motrice supplémentaire (aphasie transcorticale motrice).",
+"en": "Left ACA: leg motor cortex and supplementary motor area (transcortical motor aphasia)."
+},
+"niveau": 1,
+"refs": [
+"kumral2002_077",
+"bogousslavsky1990_085"
+]
+},
+{
+"id": "S10",
+"fr": "Paralysie faciale périphérique gauche, déficit du bras et de la jambe droits.",
+"en": "Left peripheral facial palsy, weakness of the right arm and leg.",
+"reponse": [
+25
+],
+"alternatives": [],
+"explication": {
+"fr": "Syndrome alterne du pont gauche (Millard-Gubler). Classique en cours, mais rarement pur en pratique.",
+"en": "Crossed syndrome of the left pons (Millard-Gubler). A textbook classic, but rarely pure in practice."
+},
+"niveau": 1,
+"refs": [
+"bassetti1996_368"
+]
+},
+{
+"id": "S11",
+"fr": "Ne reconnaît plus les visages familiers, quadranopsie supérieure gauche.",
+"en": "No longer recognises familiar faces, left superior quadrantanopia.",
+"reponse": [
+18,
+20
+],
+"alternatives": [],
+"explication": {
+"fr": "Prosopagnosie : gyrus fusiforme, surtout droit. L'atteinte bilatérale est fréquente.",
+"en": "Prosopagnosia: fusiform gyrus, mainly on the right. Bilateral lesions are common."
+},
+"niveau": 3,
+"refs": [
+"robotham2023_522"
+]
+},
+{
+"id": "S12",
+"fr": "Dysarthrie et main gauche maladroite, sans trouble sensitif ni visuel.",
+"en": "Dysarthria and a clumsy left hand, no sensory or visual deficit.",
+"reponse": [
+6
+],
+"alternatives": [
+34,
+26,
+4
+],
+"explication": {
+"fr": "Syndrome dysarthrie-main malhabile : capsule interne ou noyau caudé droit ; le pont droit est une autre localisation classique.",
+"en": "Dysarthria-clumsy hand syndrome: right internal capsule or caudate nucleus; the right pons is another classic site."
+},
+"niveau": 2,
+"refs": [
+"schonewille1999_908"
+]
+},
+{
+"id": "S13",
+"fr": "Déficit brachiofacial gauche, dysarthrie, tête et yeux déviés vers la droite.",
+"en": "Left face and arm weakness, dysarthria, head and eyes deviated to the right.",
+"reponse": [
+8
+],
+"alternatives": [
+6
+],
+"explication": {
+"fr": "Branches antérieures de l'ACM droite. Les yeux regardent la lésion ; un infarctus profond étendu est possible.",
+"en": "Anterior branches of the right MCA. The eyes look towards the lesion; a large deep infarct is possible."
+},
+"niveau": 1,
+"refs": [
+"bogousslavsky1989_358",
+"singer2006_621"
+]
+},
+{
+"id": "S14",
+"fr": "Langage fluent mais incompréhensible, compréhension nulle, quadranopsie droite, force normale.",
+"en": "Fluent but unintelligible speech, no comprehension, right quadrantanopia, normal strength.",
+"reponse": [
+11
+],
+"alternatives": [
+9
+],
+"explication": {
+"fr": "Branches postérieures de l'ACM gauche : cortex temporal supérieur postérieur (Wernicke) et radiations optiques.",
+"en": "Posterior branches of the left MCA: posterior superior temporal cortex (Wernicke) and optic radiations."
+},
+"niveau": 1,
+"refs": [
+"bogousslavsky1989_358",
+"biondo2024_380"
+]
+},
+{
+"id": "S15",
+"fr": "Engourdissement droit de la face, du bras et de la jambe, sans déficit moteur.",
+"en": "Right-sided numbness of the face, arm and leg, no motor deficit.",
+"reponse": [
+21
+],
+"alternatives": [
+9
+],
+"explication": {
+"fr": "Déficit sensitif pur : thalamus latéral gauche. Une lésion de l'opercule pariétal peut l'imiter.",
+"en": "Pure sensory stroke: left lateral thalamus. A parietal opercular lesion can mimic it."
+},
+"niveau": 1,
+"refs": [
+"schmahmann2003_968",
+"bassetti1993_950"
+]
+},
+{
+"id": "S16",
+"fr": "Droitier : acalculie, agraphie, agnosie des doigts, confusion droite-gauche.",
+"en": "Right-handed patient: acalculia, agraphia, finger agnosia, right-left confusion.",
+"reponse": [
+9
+],
+"alternatives": [
+13
+],
+"explication": {
+"fr": "Syndrome de Gerstmann, gyrus angulaire gauche. La forme complète et isolée est rare.",
+"en": "Gerstmann syndrome, left angular gyrus. The complete isolated form is rare."
+},
+"niveau": 2,
+"refs": [
+"ranzini2023_549",
+"benton1992_804"
+]
+},
+{
+"id": "S17",
+"fr": "Déficit brachiofacial droit, aphasie non fluente, compréhension préservée.",
+"en": "Right face and arm weakness, non-fluent aphasia, preserved comprehension.",
+"reponse": [
+7
+],
+"alternatives": [],
+"explication": {
+"fr": "Branches antérieures de l'ACM gauche : cortex moteur latéral et région de Broca, jambe relativement épargnée.",
+"en": "Anterior branches of the left MCA: lateral motor cortex and Broca's region, with relative sparing of the leg."
+},
+"niveau": 1,
+"refs": [
+"bogousslavsky1989_358",
+"na2022_227"
+]
+},
+{
+"id": "S18",
+"fr": "Dysarthrie, instabilité et ataxie des membres gauches, sans vertige ni surdité.",
+"en": "Dysarthria, unsteadiness and left limb ataxia, no vertigo or deafness.",
+"reponse": [
+27
+],
+"alternatives": [
+29
+],
+"explication": {
+"fr": "Cervelet supérieur gauche. Les troubles de la marche dominent, le vertige et la céphalée sont moins fréquents qu'avec la PICA.",
+"en": "Left superior cerebellum. Gait disturbance predominates; vertigo and headache are less common than with the PICA."
+},
+"niveau": 2,
+"refs": [
+"kase1993_555"
+]
+},
+{
+"id": "S19",
+"fr": "Hémianopsie droite, lecture impossible, écriture et langage oral normaux.",
+"en": "Right hemianopia, unable to read, normal writing and spoken language.",
+"reponse": [
+19
+],
+"alternatives": [],
+"explication": {
+"fr": "Alexie sans agraphie : cortex occipito-temporal ventral gauche ou fibres du splénium du corps calleux.",
+"en": "Alexia without agraphia: left ventral occipitotemporal cortex or splenial fibres of the corpus callosum."
+},
+"niveau": 1,
+"refs": [
+"rodriguezlopez2018_626",
+"kumral2004_825"
+]
+},
+{
+"id": "S20",
+"fr": "Somnolence fluctuante, regard vertical paralysé, puis amnésie ; pas d'hémiplégie.",
+"en": "Fluctuating drowsiness, vertical gaze palsy, then amnesia; no hemiplegia.",
+"reponse": [
+21,
+22
+],
+"alternatives": [
+25,
+26
+],
+"explication": {
+"fr": "Infarctus paramédian des deux thalamus, parfois par une artère unique issue d'une ACP (artère de Percheron).",
+"en": "Paramedian infarct of both thalami, sometimes from a single artery arising from one PCA (artery of Percheron)."
+},
+"niveau": 2,
+"refs": [
+"schmahmann2003_968",
+"bogousslavsky1988_064"
+]
+},
+{
+"id": "S21",
+"fr": "Hémiplégie, hémianesthésie et hémianopsie gauches, sans négligence, vigilance normale.",
+"en": "Left hemiplegia, hemisensory loss and hemianopia, no neglect, normal alertness.",
+"reponse": [
+34
+],
+"alternatives": [
+22
+],
+"explication": {
+"fr": "Triade classique, le plus souvent incomplète : bras postérieur de la capsule interne droite. Une atteinte proximale de l'ACP peut y ressembler.",
+"en": "Classic triad, most often incomplete: posterior limb of the right internal capsule. A proximal PCA lesion can look similar."
+},
+"niveau": 2,
+"refs": [
+"helgason1986_746"
+]
+},
+{
+"id": "S22",
+"fr": "Patient éveillé mais immobile et muet, faiblesse des deux jambes, incontinence.",
+"en": "Awake but motionless and mute, weakness of both legs, incontinence.",
+"reponse": [
+1,
+2
+],
+"alternatives": [],
+"explication": {
+"fr": "Mutisme akinétique par atteinte des deux ACA, parfois issues d'un tronc commun. Évoquer aussi une compression médullaire si la vigilance et la parole sont normales.",
+"en": "Akinetic mutism from bilateral ACA involvement, sometimes with a common trunk. If alertness and speech are normal, consider spinal cord compression."
+},
+"niveau": 2,
+"refs": [
+"kumral2002_077"
+]
+},
+{
+"id": "S23",
+"fr": "Vertige aigu, vomissements, céphalée, chute vers la gauche ; audition et force normales.",
+"en": "Acute vertigo, vomiting, headache, falls to the left; normal hearing and strength.",
+"reponse": [
+29
+],
+"alternatives": [
+35
+],
+"explication": {
+"fr": "Cervelet inférieur gauche. Peut imiter une névrite vestibulaire. Surveiller l'œdème et l'hydrocéphalie.",
+"en": "Left inferior cerebellum. Can mimic vestibular neuritis. Monitor for oedema and hydrocephalus."
+},
+"niveau": 1,
+"refs": [
+"kase1993_555"
+]
+},
+{
+"id": "S24",
+"fr": "Perte brutale d'initiative, dysarthrie, légère faiblesse du bras gauche.",
+"en": "Sudden loss of initiative, dysarthria, mild left arm weakness.",
+"reponse": [
+6
+],
+"alternatives": [
+4
+],
+"explication": {
+"fr": "Infarctus de la tête du noyau caudé droit, irriguée par les lenticulo-striées latérales et médiales (dont l'artère de Heubner).",
+"en": "Infarct of the head of the right caudate nucleus, supplied by the lateral and medial lenticulostriate arteries (including Heubner's artery)."
+},
+"niveau": 3,
+"refs": [
+"kumral1999_396",
+"caplan1990_818"
+]
+},
+{
+"id": "S25",
+"fr": "Déficit moteur de la jambe gauche, membres gauches sous-utilisés, confusion aiguë.",
+"en": "Left leg weakness, underuse of the left limbs, acute confusion.",
+"reponse": [
+2
+],
+"alternatives": [],
+"explication": {
+"fr": "ACA droite : déficit à prédominance crurale et négligence motrice.",
+"en": "Right ACA: leg-predominant weakness and motor neglect."
+},
+"niveau": 1,
+"refs": [
+"kumral2002_077"
+]
+},
+{
+"id": "S26",
+"fr": "Faiblesse isolée de la main droite, sans atteinte de la face ni de la jambe.",
+"en": "Isolated weakness of the right hand, sparing the face and leg.",
+"reponse": [
+7
+],
+"alternatives": [
+9
+],
+"explication": {
+"fr": "Petit infarctus de la zone de la main du cortex moteur gauche. Il peut simuler une paralysie d'un nerf périphérique.",
+"en": "Small infarct of the hand area of the left motor cortex. It can mimic a peripheral nerve palsy."
+},
+"niveau": 2,
+"refs": [
+"finkelsteyn2019_548",
+"celebisoy2007_716"
+]
+},
+{
+"id": "S27",
+"fr": "Agitation confuse, négligence et hémianopsie gauches, sans déficit moteur.",
+"en": "Agitated confusion, left neglect and left hemianopia, no motor deficit.",
+"reponse": [
+12,
+10
+],
+"alternatives": [
+20
+],
+"explication": {
+"fr": "Branches postérieures de l'ACM droite. Tableau souvent pris pour une confusion d'origine générale.",
+"en": "Posterior branches of the right MCA. Often mistaken for delirium of non-neurological cause."
+},
+"niveau": 2,
+"refs": [
+"caplan1986_866"
+]
+},
+{
+"id": "S28",
+"fr": "Vertige, surdité brutale droite, paralysie faciale périphérique et ataxie droites.",
+"en": "Vertigo, sudden right deafness, right peripheral facial palsy and right ataxia.",
+"reponse": [
+36
+],
+"alternatives": [],
+"explication": {
+"fr": "AICA droite : pont latéral, pédoncule cérébelleux moyen et oreille interne. La surdité oriente vers cette artère.",
+"en": "Right AICA: lateral pons, middle cerebellar peduncle and inner ear. Deafness points to this artery."
+},
+"niveau": 1,
+"refs": [
+"lee2009_177",
+"amarenco1990_529"
+]
+},
+{
+"id": "S29",
+"fr": "Cécité brutale des deux yeux, niée par le patient ; pupilles réactives.",
+"en": "Sudden blindness in both eyes, denied by the patient; reactive pupils.",
+"reponse": [
+19,
+20
+],
+"alternatives": [],
+"explication": {
+"fr": "Cécité corticale avec anosognosie (syndrome d'Anton) : lésion occipitale bilatérale, souvent par embolie au sommet du tronc basilaire.",
+"en": "Cortical blindness with anosognosia (Anton syndrome): bilateral occipital lesions, often from an embolus at the top of the basilar artery."
+},
+"niveau": 2,
+"refs": [
+"cao2020_982",
+"kumral2004_825"
+]
+},
+{
+"id": "S30",
+"fr": "Objets non reconnus au toucher par la main gauche, sens de position perdu, force normale.",
+"en": "Objects not recognised by touch with the left hand, position sense lost, normal strength.",
+"reponse": [
+10
+],
+"alternatives": [],
+"explication": {
+"fr": "Syndrome sensitif cortical : cortex pariétal droit. La douleur et la température restent perçues.",
+"en": "Cortical sensory syndrome: right parietal cortex. Pain and temperature sensation are preserved."
+},
+"niveau": 2,
+"refs": [
+"bassetti1993_950"
+]
+},
+{
+"id": "S31",
+"fr": "Hypoesthésie et ataxie des membres gauches, force presque normale.",
+"en": "Sensory loss and ataxia of the left limbs, near-normal strength.",
+"reponse": [
+22
+],
+"alternatives": [
+34,
+26
+],
+"explication": {
+"fr": "Hémiataxie-hypoesthésie : thalamus latéral droit, territoire inférolatéral (thalamogéniculé).",
+"en": "Hemiataxia-hypaesthesia: right lateral thalamus, inferolateral (thalamogeniculate) territory."
+},
+"niveau": 2,
+"refs": [
+"melo1992_235",
+"schmahmann2003_968"
+]
+},
+{
+"id": "S32",
+"fr": "Déficit du bras et de la jambe droits, face épargnée, langue déviée à gauche.",
+"en": "Weakness of the right arm and leg, face spared, tongue deviates to the left.",
+"reponse": [
+25
+],
+"alternatives": [],
+"explication": {
+"fr": "Infarctus médian du bulbe gauche : pyramide et fibres du XII. La langue tirée dévie du côté de la lésion.",
+"en": "Left medial medullary infarct: pyramid and twelfth nerve fibres. The protruded tongue deviates towards the lesion."
+},
+"niveau": 3,
+"refs": [
+"kim2009_797",
+"kumral2002_873"
+]
+},
+{
+"id": "S33",
+"fr": "Déficit brachiofacial droit, dysarthrie, sans aphasie ni hémianopsie.",
+"en": "Right face and arm weakness, dysarthria, no aphasia or hemianopia.",
+"reponse": [
+7
+],
+"alternatives": [
+5,
+25
+],
+"explication": {
+"fr": "Atteinte du cortex moteur latéral gauche. Une lésion profonde (corona radiata, capsule interne) ou du pont gauche peut donner le même tableau.",
+"en": "Left lateral motor cortex involvement. A deep lesion (corona radiata, internal capsule) or a left pontine lesion can look the same."
+},
+"niveau": 2,
+"refs": [
+"bogousslavsky1989_358",
+"schonewille1999_908"
+]
+},
+{
+"id": "S34",
+"fr": "N'enregistre plus les faits nouveaux, surtout verbaux, hémianopsie droite, force normale.",
+"en": "Cannot retain new information, mainly verbal; right hemianopia, normal strength.",
+"reponse": [
+23
+],
+"alternatives": [
+21
+],
+"explication": {
+"fr": "Hippocampe gauche, branches de l'ACP. Une lésion du thalamus antérieur ou paramédian donne aussi une amnésie, sans hémianopsie en général.",
+"en": "Left hippocampus, branches of the PCA. An anterior or paramedian thalamic lesion also causes amnesia, usually without hemianopia."
+},
+"niveau": 2,
+"refs": [
+"benke2022_171"
+]
+},
+{
+"id": "S35",
+"fr": "Hémiplégie, hémianesthésie et hémianopsie droites ; langage et vigilance normaux.",
+"en": "Right hemiplegia, hemisensory loss and hemianopia; normal language and alertness.",
+"reponse": [
+33
+],
+"alternatives": [
+21
+],
+"explication": {
+"fr": "Triade classique, le plus souvent incomplète : bras postérieur de la capsule interne gauche. L'absence d'aphasie plaide contre un grand infarctus sylvien.",
+"en": "Classic triad, most often incomplete: posterior limb of the left internal capsule. The absence of aphasia argues against a large MCA infarct."
+},
+"niveau": 2,
+"refs": [
+"helgason1986_746"
+]
+}
+],
+"references": {
+"kumral2002_591": {
+"citation": "Kumral E, Bayulkem G, Akyol A et al. Mesencephalic and associated posterior circulation infarcts. Stroke. 2002;33(9):2224-31.",
+"pmid": "12215591",
+"doi": "10.1161/01.str.0000027438.93029.87",
+"etude": "cohorte"
+},
+"heinsius1998_351": {
+"citation": "Heinsius T, Bogousslavsky J, Van Melle G. Large infarcts in the middle cerebral artery territory. Etiology and outcome patterns. Neurology. 1998;50(2):341-50.",
+"pmid": "9484351",
+"doi": "10.1212/wnl.50.2.341",
+"etude": "cohorte"
+},
+"kumral2004_825": {
+"citation": "Kumral E, Bayulkem G, Ataç C et al. Spectrum of superficial posterior cerebral artery territory infarcts. Eur J Neurol. 2004;11(4):237-46.",
+"pmid": "15061825",
+"doi": "10.1046/j.1468-1331.2003.00750.x",
+"etude": "cohorte"
+},
+"cals2002_669": {
+"citation": "Cals N, Devuyst G, Afsar N et al. Pure superficial posterior cerebral artery territory infarction in The Lausanne Stroke Registry. J Neurol. 2002;249(7):855-61.",
+"pmid": "12140669",
+"doi": "10.1007/s00415-002-0742-0",
+"etude": "cohorte"
+},
+"schonewille1999_908": {
+"citation": "Schonewille WJ, Tuhrim S, Singer MB et al. Diffusion-weighted MRI in acute lacunar syndromes. A clinical-radiological correlation study. Stroke. 1999;30(10):2066-9.",
+"pmid": "10512908",
+"doi": "10.1161/01.str.30.10.2066",
+"etude": "cohorte"
+},
+"amarenco1990_223": {
+"citation": "Amarenco P, Hauw JJ. Cerebellar infarction in the territory of the superior cerebellar artery: a clinicopathologic study of 33 cases. Neurology. 1990;40(9):1383-90.",
+"pmid": "2392223",
+"doi": "10.1212/wnl.40.9.1383",
+"etude": "cohorte"
+},
+"kim2003_095": {
+"citation": "Kim JS. Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients. Brain. 2003;126(Pt 8):1864-72.",
+"pmid": "12805095",
+"doi": "10.1093/brain/awg169",
+"etude": "cohorte"
+},
+"kim1994_356": {
+"citation": "Kim JS, Lee JH, Suh DC et al. Spectrum of lateral medullary syndrome. Correlation between clinical findings and magnetic resonance imaging in 33 subjects. Stroke. 1994;25(7):1405-10.",
+"pmid": "8023356",
+"doi": "10.1161/01.str.25.7.1405",
+"etude": "cohorte"
+},
+"singer2006_621": {
+"citation": "Singer OC, Humpich MC, Laufs H et al. Conjugate eye deviation in acute stroke: incidence, hemispheric asymmetry, and lesion pattern. Stroke. 2006;37(11):2726-32.",
+"pmid": "17008621",
+"doi": "10.1161/01.STR.0000244809.67376.10",
+"etude": "cohorte"
+},
+"wall1983_820": {
+"citation": "Wall M, Wray SH. The one-and-a-half syndrome--a unilateral disorder of the pontine tegmentum: a study of 20 cases and review of the literature. Neurology. 1983;33(8):971-80.",
+"pmid": "6683820",
+"doi": "10.1212/wnl.33.8.971",
+"etude": "cas"
+},
+"deseze1999_768": {
+"citation": "de Seze J, Lucas C, Leclerc X et al. One-and-a-half syndrome in pontine infarcts: MRI correlates. Neuroradiology. 1999;41(9):666-9.",
+"pmid": "10525768",
+"doi": "10.1007/s002340050821",
+"etude": "cas"
+},
+"kumral2002_077": {
+"citation": "Kumral E, Bayulkem G, Evyapan D et al. Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings. Eur J Neurol. 2002;9(6):615-24.",
+"pmid": "12453077",
+"doi": "10.1046/j.1468-1331.2002.00452.x",
+"etude": "cohorte"
+},
+"bogousslavsky1990_085": {
+"citation": "Bogousslavsky J, Regli F. Anterior cerebral artery territory infarction in the Lausanne Stroke Registry. Clinical and etiologic patterns. Arch Neurol. 1990;47(2):144-50.",
+"pmid": "2302085",
+"doi": "10.1001/archneur.1990.00530020040012",
+"etude": "cohorte"
+},
+"bassetti1996_368": {
+"citation": "Bassetti C, Bogousslavsky J, Barth A et al. Isolated infarcts of the pons. Neurology. 1996;46(1):165-75.",
+"pmid": "8559368",
+"doi": "10.1212/wnl.46.1.165",
+"etude": "cohorte"
+},
+"robotham2023_522": {
+"citation": "Robotham RJ, Rice GE, Leff AP et al. Systematic evaluation of high-level visual deficits and lesions in posterior cerebral artery stroke. Brain Commun. 2023;5(2):fcad050.",
+"pmid": "36938522",
+"doi": "10.1093/braincomms/fcad050",
+"etude": "LSM"
+},
+"bogousslavsky1989_358": {
+"citation": "Bogousslavsky J, Van Melle G, Regli F. Middle cerebral artery pial territory infarcts: a study of the Lausanne Stroke Registry. Ann Neurol. 1989;25(6):555-60.",
+"pmid": "2742358",
+"doi": "10.1002/ana.410250605",
+"etude": "cohorte"
+},
+"biondo2024_380": {
+"citation": "Biondo N, Ivanova MV, Pracar AL et al. Mapping sentence comprehension and syntactic complexity: evidence from 131 stroke survivors. Brain Commun. 2024;6(6):fcae379.",
+"pmid": "39554380",
+"doi": "10.1093/braincomms/fcae379",
+"etude": "LSM"
+},
+"schmahmann2003_968": {
+"citation": "Schmahmann JD. Vascular syndromes of the thalamus. Stroke. 2003;34(9):2264-78.",
+"pmid": "12933968",
+"doi": "10.1161/01.STR.0000087786.38997.9E",
+"etude": "revue"
+},
+"bassetti1993_950": {
+"citation": "Bassetti C, Bogousslavsky J, Regli F. Sensory syndromes in parietal stroke. Neurology. 1993;43(10):1942-9.",
+"pmid": "8413950",
+"doi": "10.1212/wnl.43.10.1942",
+"etude": "cohorte"
+},
+"ranzini2023_549": {
+"citation": "Ranzini M, Ferrazzi G, D'Imperio D et al. White matter tract disconnection in Gerstmann's syndrome: Insights from a single case study. Cortex. 2023;166:322-337.",
+"pmid": "37478549",
+"doi": "10.1016/j.cortex.2023.05.016",
+"etude": "cas"
+},
+"benton1992_804": {
+"citation": "Benton AL. Gerstmann's syndrome. Arch Neurol. 1992;49(5):445-7.",
+"pmid": "1580804",
+"doi": "10.1001/archneur.1992.00530290027007",
+"etude": "cas"
+},
+"na2022_227": {
+"citation": "Na Y, Jung J, Tench CR et al. Language systems from lesion-symptom mapping in aphasia: A meta-analysis of voxel-based lesion mapping studies. Neuroimage Clin. 2022;35:103038.",
+"pmid": "35569227",
+"doi": "10.1016/j.nicl.2022.103038",
+"etude": "méta-analyse"
+},
+"kase1993_555": {
+"citation": "Kase CS, Norrving B, Levine SR et al. Cerebellar infarction. Clinical and anatomic observations in 66 cases. Stroke. 1993;24(1):76-83.",
+"pmid": "8418555",
+"doi": "10.1161/01.str.24.1.76",
+"etude": "cohorte"
+},
+"rodriguezlopez2018_626": {
+"citation": "Rodríguez-López C, Guerrero Molina MP, Martínez Salio A. Pure alexia: two cases and a new neuroanatomical classification. J Neurol. 2018;265(2):436-438.",
+"pmid": "29181626",
+"doi": "10.1007/s00415-017-8691-9",
+"etude": "cas"
+},
+"bogousslavsky1988_064": {
+"citation": "Bogousslavsky J, Regli F, Uske A. Thalamic infarcts: clinical syndromes, etiology, and prognosis. Neurology. 1988;38(6):837-48.",
+"pmid": "3368064",
+"doi": "10.1212/wnl.38.6.837",
+"etude": "cohorte"
+},
+"helgason1986_746": {
+"citation": "Helgason C, Caplan LR, Goodwin J et al. Anterior choroidal artery-territory infarction. Report of cases and review. Arch Neurol. 1986;43(7):681-6.",
+"pmid": "3729746",
+"doi": "10.1001/archneur.1986.00520070039015",
+"etude": "cas"
+},
+"kumral1999_396": {
+"citation": "Kumral E, Evyapan D, Balkir K. Acute caudate vascular lesions. Stroke. 1999;30(1):100-8.",
+"pmid": "9880396",
+"doi": "10.1161/01.str.30.1.100",
+"etude": "cohorte"
+},
+"caplan1990_818": {
+"citation": "Caplan LR, Schmahmann JD, Kase CS et al. Caudate infarcts. Arch Neurol. 1990;47(2):133-43.",
+"pmid": "2405818",
+"doi": "10.1001/archneur.1990.00530020029011",
+"etude": "cohorte"
+},
+"finkelsteyn2019_548": {
+"citation": "Finkelsteyn AM, Saucedo MA, Miquelini LA et al. Ischemic stroke of the \"hand knob area\": A case series and literature review. J Clin Neurosci. 2019;65:100-105.",
+"pmid": "30910548",
+"doi": "10.1016/j.jocn.2019.03.025",
+"etude": "cas"
+},
+"celebisoy2007_716": {
+"citation": "Celebisoy M, Ozdemirkiran T, Tokucoglu F et al. Isolated hand palsy due to cortical infarction: localization of the motor hand area. Neurologist. 2007;13(6):376-9.",
+"pmid": "18090716",
+"doi": "10.1097/NRL.0b013e31814db093",
+"etude": "cas"
+},
+"caplan1986_866": {
+"citation": "Caplan LR, Kelly M, Kase CS et al. Infarcts of the inferior division of the right middle cerebral artery: mirror image of Wernicke's aphasia. Neurology. 1986;36(8):1015-20.",
+"pmid": "3736866",
+"doi": "10.1212/wnl.36.8.1015",
+"etude": "cohorte"
+},
+"lee2009_177": {
+"citation": "Lee H, Kim JS, Chung EJ et al. Infarction in the territory of anterior inferior cerebellar artery: spectrum of audiovestibular loss. Stroke. 2009;40(12):3745-51.",
+"pmid": "19797177",
+"doi": "10.1161/STROKEAHA.109.564682",
+"etude": "cohorte"
+},
+"amarenco1990_529": {
+"citation": "Amarenco P, Hauw JJ. Cerebellar infarction in the territory of the anterior and inferior cerebellar artery. A clinicopathological study of 20 cases. Brain. 1990;113 ( Pt 1):139-55.",
+"pmid": "2302529",
+"doi": "10.1093/brain/113.1.139",
+"etude": "cas"
+},
+"cao2020_982": {
+"citation": "Cao S, Zhu X, Zhang W et al. Anton's syndrome as a presentation of Trousseau syndrome involving the bilateral optic radiation. J Int Med Res. 2020;48(11):300060520972907.",
+"pmid": "33233982",
+"doi": "10.1177/0300060520972907",
+"etude": "cas"
+},
+"melo1992_235": {
+"citation": "Melo TP, Bogousslavsky J. Hemiataxia-hypesthesia: a thalamic stroke syndrome. J Neurol Neurosurg Psychiatry. 1992;55(7):581-4.",
+"pmid": "1640235",
+"doi": "10.1136/jnnp.55.7.581",
+"etude": "cas"
+},
+"kim2009_797": {
+"citation": "Kim JS, Han YS. Medial medullary infarction: clinical, imaging, and outcome study in 86 consecutive patients. Stroke. 2009;40(10):3221-5.",
+"pmid": "19628797",
+"doi": "10.1161/STROKEAHA.109.559864",
+"etude": "cohorte"
+},
+"kumral2002_873": {
+"citation": "Kumral E, Afsar N, Kirbas D et al. Spectrum of medial medullary infarction: clinical and magnetic resonance imaging findings. J Neurol. 2002;249(1):85-93.",
+"pmid": "11954873",
+"doi": null,
+"etude": "cohorte"
+},
+"benke2022_171": {
+"citation": "Benke T, Bodner T, Wiesen D et al. The amnestic syndrome of posterior cerebral artery infarction. Eur J Neurol. 2022;29(10):2987-2995.",
+"pmid": "35708171",
+"doi": "10.1111/ene.15449",
+"etude": "cohorte"
+}
+}
+}

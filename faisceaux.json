@@ -1,0 +1,3839 @@
+{
+"atlas": {
+"nom": "HCP1065, atlas tractographique moyen (Yeh 2022), 48 faisceaux affichés",
+"citation": "Yeh FC. Population-based tract-to-region connectome of the human brain and its hierarchical topology. Nat Commun 2022;13:4933.",
+"doi": "10.1038/s41467-022-32595-4",
+"licence": "CC BY-SA 4.0 (github.com/data-others/tract), données HCP : mention du Human Connectome Project requise",
+"modifications": "Fibres d'origine en espace ICBM 2009a non linéaire asymétrique (même modèle que le T1 2009b de l'app, sans recalage). Sous-composantes regroupées, fibres isolées retirées, tirage d'au plus 160 fibres environ par faisceau, lissage léger et rééchantillonnage à 3 mm. Une fibre affichée représente une trajectoire moyenne de tractographie, pas un axone."
+},
+"faisceaux": [
+{
+"id": 1,
+"paire": "af",
+"cote": "G",
+"nom": "Faisceau arqué",
+"court": "Faisceau arqué",
+"groupe": "Association",
+"couleur": "#e6194b",
+"fonctions": [
+{
+"texte": "Langage : syntaxe et répétition",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": true,
+"refs": [
+"zhang2021"
+],
+"divergence": "Une méta-analyse de cartographies lésionnelles attribue la répétition au gyrus temporal supérieur postérieur.",
+"refs_contre": [
+"na2022"
+]
+},
+{
+"texte": "Programmation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Lecture et phonologie",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": true,
+"refs": [
+"vandermosten2012",
+"martins2024",
+"pinar2025"
+],
+"divergence": "Une méta-analyse voxel par voxel ne trouve aucun corrélat fiable de la dyslexie dans la substance blanche.",
+"refs_contre": [
+"moreau2018"
+]
+},
+{
+"texte": "Latéralisation hémisphérique du langage",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"andrulyte2026"
+]
+}
+],
+"deficits": [
+{
+"texte": "Aphasie post-AVC : sévérité et récupération",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique (diffusion)",
+"divergent": false,
+"refs": [
+"narimani2026",
+"zhu2023"
+]
+},
+{
+"texte": "Réduction de la fluence du langage",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"marchina2011",
+"hope2016",
+"basilakos2014",
+"alyahya2020",
+"ding2023"
+]
+},
+{
+"texte": "Manque du mot",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"marchina2011",
+"hope2016",
+"hillis2018"
+]
+},
+{
+"texte": "Trouble de la répétition",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": true,
+"refs": [
+"kummerer2013",
+"mei2026",
+"fridriksson2010"
+],
+"divergence": "Trois cartographies et une méta-analyse désignent plutôt le cortex temporo-pariétal que le faisceau.",
+"refs_contre": [
+"baldo2012",
+"rogalsky2015",
+"baboyan2021",
+"na2022"
+]
+},
+{
+"texte": "Trouble de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Cohorte (diffusion)",
+"divergent": false,
+"refs": [
+"chilvers2022"
+]
+}
+],
+"note": "Trajet : lobe temporal postérieur vers lobe frontal (voie dorsale du langage). C'est le faisceau le plus prédictif de la récupération d'une aphasie."
+},
+{
+"id": 2,
+"paire": "af",
+"cote": "D",
+"nom": "Faisceau arqué",
+"court": "Faisceau arqué",
+"groupe": "Association",
+"couleur": "#e6194b",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Biais de bissection de ligne vers la droite",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"wiesen2020"
+]
+},
+{
+"texte": "Trouble de la réorientation de l'attention",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"coll2024"
+]
+},
+{
+"texte": "Trouble de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Cohorte (diffusion)",
+"divergent": false,
+"refs": [
+"chilvers2022"
+]
+}
+],
+"note": "Trajet : lobe temporal postérieur vers lobe frontal. Aucune synthèse ne lui attribue de fonction propre."
+},
+{
+"id": 3,
+"paire": "slf2",
+"cote": "G",
+"nom": "Faisceau longitudinal supérieur II",
+"court": "FLS II",
+"groupe": "Association",
+"couleur": "#ff8c1a",
+"fonctions": [
+{
+"texte": "Programmation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Fonctions exécutives (après traumatisme crânien)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc"
+]
+},
+{
+"texte": "Lecture",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"martins2024",
+"pinar2025"
+]
+},
+{
+"texte": "Calcul",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"matejko2015"
+]
+}
+],
+"deficits": [
+{
+"texte": "Aphasie post-AVC, dont trouble de la syntaxe",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021",
+"zhu2023"
+]
+},
+{
+"texte": "Apraxie gestuelle",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"watson2015",
+"kusch2018",
+"pizzamiglio2019",
+"rounis2021"
+]
+},
+{
+"texte": "Réduction de la fluence verbale et du discours",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"li2017",
+"cipolotti2020",
+"ding2023",
+"halai2017"
+]
+},
+{
+"texte": "Trouble exécutif (maladie des petits vaisseaux)",
+"niveau": "C",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"biesbroek2013"
+]
+}
+],
+"note": "Trajet : lobule pariétal inférieur vers gyrus frontal moyen. Les études ne séparent pas toujours les branches II et III du faisceau longitudinal supérieur."
+},
+{
+"id": 4,
+"paire": "slf2",
+"cote": "D",
+"nom": "Faisceau longitudinal supérieur II",
+"court": "FLS II",
+"groupe": "Association",
+"couleur": "#ff8c1a",
+"fonctions": [
+{
+"texte": "Perception et attention spatiales",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025",
+"landers2022",
+"bonada2026"
+]
+},
+{
+"texte": "Fonctions exécutives (après traumatisme crânien)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc"
+]
+}
+],
+"deficits": [
+{
+"texte": "Négligence spatiale gauche",
+"niveau": "A",
+"type": "Méta-analyse de cartographies lésionnelles",
+"divergent": true,
+"refs": [
+"chechlacz2012",
+"molenberghs2012",
+"bonada2026"
+],
+"divergence": "Corrélats très variables dans une revue de 34 études ; une cartographie ne retrouve pas la branche II.",
+"refs_contre": [
+"moore2023",
+"machner2018"
+]
+},
+{
+"texte": "Dysphagie",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+},
+{
+"texte": "Trouble exécutif (maladie des petits vaisseaux)",
+"niveau": "C",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"biesbroek2013"
+]
+}
+],
+"note": "Trajet : lobule pariétal inférieur vers gyrus frontal moyen. Les études ne séparent pas toujours les branches II et III du faisceau longitudinal supérieur."
+},
+{
+"id": 5,
+"paire": "slf3",
+"cote": "G",
+"nom": "Faisceau longitudinal supérieur III",
+"court": "FLS III",
+"groupe": "Association",
+"couleur": "#ffc21a",
+"fonctions": [
+{
+"texte": "Fonctions exécutives (après traumatisme crânien)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc"
+]
+},
+{
+"texte": "Mémoire de travail verbale",
+"niveau": "RS",
+"type": "Stimulation peropératoire (revue systématique)",
+"divergent": false,
+"refs": [
+"landers2022"
+]
+},
+{
+"texte": "Lecture",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"martins2024",
+"pinar2025"
+]
+},
+{
+"texte": "Calcul",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"matejko2015"
+]
+}
+],
+"deficits": [
+{
+"texte": "Aphasie post-AVC, dont trouble de la syntaxe",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021",
+"zhu2023"
+]
+},
+{
+"texte": "Apraxie gestuelle",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"watson2015",
+"kusch2018",
+"pizzamiglio2019",
+"rounis2021"
+]
+},
+{
+"texte": "Trouble de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Cohorte (diffusion)",
+"divergent": false,
+"refs": [
+"chilvers2022"
+]
+},
+{
+"texte": "Trouble exécutif (maladie des petits vaisseaux)",
+"niveau": "C",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"biesbroek2013"
+]
+}
+],
+"note": "Trajet : gyrus supramarginal vers gyrus frontal inférieur. Les études ne séparent pas toujours les branches II et III du faisceau longitudinal supérieur."
+},
+{
+"id": 6,
+"paire": "slf3",
+"cote": "D",
+"nom": "Faisceau longitudinal supérieur III",
+"court": "FLS III",
+"groupe": "Association",
+"couleur": "#ffc21a",
+"fonctions": [
+{
+"texte": "Perception et attention spatiales",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Fonctions exécutives (après traumatisme crânien)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc"
+]
+}
+],
+"deficits": [
+{
+"texte": "Négligence spatiale gauche",
+"niveau": "A",
+"type": "Méta-analyse de cartographies lésionnelles",
+"divergent": true,
+"refs": [
+"chechlacz2012",
+"molenberghs2012"
+],
+"divergence": "Une revue de 34 études trouve des corrélats lésionnels très variables selon les tests et les formes de négligence.",
+"refs_contre": [
+"moore2023"
+]
+},
+{
+"texte": "Dysphagie",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+},
+{
+"texte": "Trouble de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Cohorte (diffusion)",
+"divergent": false,
+"refs": [
+"chilvers2022"
+]
+},
+{
+"texte": "Trouble exécutif (maladie des petits vaisseaux)",
+"niveau": "C",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"biesbroek2013"
+]
+}
+],
+"note": "Trajet : gyrus supramarginal vers gyrus frontal inférieur. Les études ne séparent pas toujours les branches II et III du faisceau longitudinal supérieur."
+},
+{
+"id": 7,
+"paire": "tpat",
+"cote": "G",
+"nom": "Segment postérieur du faisceau arqué (temporo-pariétal)",
+"court": "Arqué, segment post.",
+"groupe": "Association",
+"couleur": "#c2185b",
+"fonctions": [
+{
+"texte": "Traitement sémantique",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": true,
+"refs": [
+"cocquyt2020"
+],
+"divergence": "La revue juge ce rôle encore à confirmer."
+}
+],
+"deficits": [
+{
+"texte": "Trouble phonologique",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"alyahya2020"
+]
+}
+],
+"note": "Trajet : lobe temporal postérieur vers lobule pariétal inférieur."
+},
+{
+"id": 8,
+"paire": "tpat",
+"cote": "D",
+"nom": "Segment postérieur du faisceau arqué (temporo-pariétal)",
+"court": "Arqué, segment post.",
+"groupe": "Association",
+"couleur": "#c2185b",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Négligence et biais de l'attention vers la droite",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"machner2018"
+]
+}
+],
+"note": "Trajet : lobe temporal postérieur vers lobule pariétal inférieur. Aucune synthèse ne lui attribue de fonction propre."
+},
+{
+"id": 9,
+"paire": "fat",
+"cote": "G",
+"nom": "Faisceau frontal oblique (frontal aslant tract)",
+"court": "Frontal oblique",
+"groupe": "Association",
+"couleur": "#9be32b",
+"fonctions": [
+{
+"texte": "Initiation et fluence de la parole",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"lacorte2021",
+"marino2024"
+]
+},
+{
+"texte": "Mémoire de travail et attention",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"lacorte2021"
+]
+}
+],
+"deficits": [
+{
+"texte": "Réduction de la fluence verbale et du discours",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"li2017",
+"cipolotti2020",
+"ding2023",
+"basilakos2014",
+"halai2017",
+"alyahya2020"
+]
+},
+{
+"texte": "Apraxie de la parole",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": true,
+"refs": [
+"zhong2022"
+],
+"divergence": "L'effet disparaît après prise en compte de la lésion du cortex voisin."
+},
+{
+"texte": "Syndrome de l'aire motrice supplémentaire, transitoire",
+"niveau": "C",
+"type": "Cohorte chirurgicale",
+"divergent": false,
+"refs": [
+"briggs2021"
+]
+}
+],
+"note": "Trajet : gyrus frontal inférieur vers aire motrice supplémentaire et pré-AMS."
+},
+{
+"id": 10,
+"paire": "fat",
+"cote": "D",
+"nom": "Faisceau frontal oblique (frontal aslant tract)",
+"court": "Frontal oblique",
+"groupe": "Association",
+"couleur": "#9be32b",
+"fonctions": [
+{
+"texte": "Attention et mémoire de travail",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"gallet2022"
+]
+},
+{
+"texte": "Inhibition du mouvement",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"gallet2022"
+]
+},
+{
+"texte": "Cognition sociale",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"gallet2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Trouble conjoint de l'attention, de la vigilance et de l'inhibition",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"kaufmann2023"
+]
+},
+{
+"texte": "Syndrome de l'aire motrice supplémentaire, transitoire",
+"niveau": "C",
+"type": "Cohorte chirurgicale",
+"divergent": false,
+"refs": [
+"briggs2021",
+"nakajima2021"
+]
+}
+],
+"note": "Trajet : gyrus frontal inférieur vers aire motrice supplémentaire et pré-AMS."
+},
+{
+"id": 11,
+"paire": "ifof",
+"cote": "G",
+"nom": "Faisceau fronto-occipital inférieur",
+"court": "Fronto-occipital inf.",
+"groupe": "Association",
+"couleur": "#1fa971",
+"fonctions": [
+{
+"texte": "Langage : traitement sémantique",
+"niveau": "MA",
+"type": "Méta-analyses (stimulation, diffusion)",
+"divergent": false,
+"refs": [
+"alexandratou2025",
+"zhang2021",
+"cocquyt2020"
+]
+},
+{
+"texte": "Dénomination et lecture",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021"
+]
+},
+{
+"texte": "Planification du geste",
+"niveau": "MA",
+"type": "Méta-analyse (IRMf et tractographie)",
+"divergent": false,
+"refs": [
+"oneal2021"
+]
+},
+{
+"texte": "Fonctions exécutives (maladie des petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": true,
+"refs": [
+"xie2022"
+],
+"divergence": "Seulement deux études, dont une de bonne qualité ; le côté n'est pas précisé."
+}
+],
+"deficits": [
+{
+"texte": "Aphasie : compréhension, dénomination, lecture",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021",
+"zhu2023"
+]
+},
+{
+"texte": "Trouble sémantique et de la compréhension",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"han2013",
+"kummerer2013",
+"biondo2024",
+"alyahya2020",
+"mirman2015"
+]
+},
+{
+"texte": "Trouble cognitif vasculaire (maladie des petits vaisseaux)",
+"niveau": "C",
+"type": "Une étude, 11 cohortes regroupées",
+"divergent": false,
+"refs": [
+"coenen2023"
+]
+}
+],
+"note": "Trajet : lobes occipital et temporal vers cortex préfrontal (voie ventrale)."
+},
+{
+"id": 12,
+"paire": "ifof",
+"cote": "D",
+"nom": "Faisceau fronto-occipital inférieur",
+"court": "Fronto-occipital inf.",
+"groupe": "Association",
+"couleur": "#1fa971",
+"fonctions": [
+{
+"texte": "Fonctions exécutives (maladie des petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": true,
+"refs": [
+"xie2022"
+],
+"divergence": "Seulement deux études, dont une de bonne qualité ; le côté n'est pas précisé."
+},
+{
+"texte": "Attention visuospatiale",
+"niveau": "RS",
+"type": "Stimulation peropératoire (revue systématique)",
+"divergent": false,
+"refs": [
+"landers2022",
+"bonada2026"
+]
+}
+],
+"deficits": [
+{
+"texte": "Négligence spatiale gauche",
+"niveau": "A",
+"type": "Méta-analyse de cartographies lésionnelles",
+"divergent": true,
+"refs": [
+"chechlacz2012"
+],
+"divergence": "Une revue de 34 études trouve des corrélats lésionnels très variables selon les tests et les formes de négligence.",
+"refs_contre": [
+"moore2023"
+]
+},
+{
+"texte": "Trouble de la reconnaissance des émotions",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"philippi2009",
+"jackson2025"
+]
+}
+],
+"note": "Trajet : lobes occipital et temporal vers cortex préfrontal (voie ventrale)."
+},
+{
+"id": 13,
+"paire": "ilf",
+"cote": "G",
+"nom": "Faisceau longitudinal inférieur",
+"court": "Longitudinal inférieur",
+"groupe": "Association",
+"couleur": "#00bcd4",
+"fonctions": [
+{
+"texte": "Lecture",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Langage : sémantique et compréhension",
+"niveau": "MA",
+"type": "Méta-analyses (stimulation, diffusion)",
+"divergent": false,
+"refs": [
+"alexandratou2025",
+"zhang2021"
+]
+},
+{
+"texte": "Calcul",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"matejko2015"
+]
+}
+],
+"deficits": [
+{
+"texte": "Aphasie post-AVC, dont trouble de la compréhension",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021",
+"zhu2023"
+]
+},
+{
+"texte": "Manque du mot",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"mehta2016",
+"burkhardt2023",
+"haldin2026",
+"rose2027"
+]
+},
+{
+"texte": "Trouble de la lecture après chirurgie",
+"niveau": "C",
+"type": "Cohorte chirurgicale",
+"divergent": false,
+"refs": [
+"honeyman2026"
+]
+},
+{
+"texte": "Alexie pure, agnosie visuelle",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"epelbaum2008",
+"decramer2019"
+]
+}
+],
+"note": "Trajet : lobe occipital vers lobe temporal antérieur."
+},
+{
+"id": 14,
+"paire": "ilf",
+"cote": "D",
+"nom": "Faisceau longitudinal inférieur",
+"court": "Longitudinal inférieur",
+"groupe": "Association",
+"couleur": "#00bcd4",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Négligence spatiale gauche",
+"niveau": "A",
+"type": "Méta-analyse de cartographies lésionnelles",
+"divergent": true,
+"refs": [
+"chechlacz2012"
+],
+"divergence": "Une revue de 34 études trouve des corrélats lésionnels très variables selon les tests et les formes de négligence.",
+"refs_contre": [
+"moore2023"
+]
+},
+{
+"texte": "Prosopagnosie",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": true,
+"refs": [
+"ivanova2024",
+"michel1989"
+],
+"divergence": "Classiquement liée à des lésions occipito-temporales bilatérales ; une lésion droite seule semble suffire dans certains cas."
+}
+],
+"note": "Trajet : lobe occipital vers lobe temporal antérieur. Aucune synthèse ne lui attribue de fonction propre à droite."
+},
+{
+"id": 15,
+"paire": "uf",
+"cote": "G",
+"nom": "Faisceau unciné",
+"court": "Unciné",
+"groupe": "Association",
+"couleur": "#b388ff",
+"fonctions": [
+{
+"texte": "Compréhension du langage",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": true,
+"refs": [
+"zhang2021"
+],
+"divergence": "Une revue de 43 études juge son rôle sémantique encore à confirmer.",
+"refs_contre": [
+"cocquyt2020"
+]
+},
+{
+"texte": "Mémoire (après traumatisme crânien léger)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhu2019tcl"
+]
+},
+{
+"texte": "Régulation émotionnelle (indirect : dépression, trouble bipolaire)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion, cas-témoins)",
+"divergent": false,
+"refs": [
+"xu2023",
+"xu2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Aphasie post-AVC, dont trouble de la compréhension",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2021",
+"zhu2023"
+]
+},
+{
+"texte": "Comportement antisocial",
+"niveau": "A",
+"type": "Revue systématique (diffusion)",
+"divergent": true,
+"refs": [
+"waller2017"
+],
+"divergence": "Anomalies diffuses de la substance blanche, non spécifiques de ce faisceau ; résultats non concluants chez l'enfant."
+},
+{
+"texte": "Trouble sémantique",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"han2013",
+"basilakos2014",
+"alyahya2020"
+]
+},
+{
+"texte": "Réduction de la fluence du langage",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": true,
+"refs": [
+"hope2016",
+"basilakos2014",
+"li2017"
+],
+"divergence": "Une étude de charge lésionnelle ne retrouve pas ce lien.",
+"refs_contre": [
+"marchina2011"
+]
+},
+{
+"texte": "Manque des noms propres après résection",
+"niveau": "C",
+"type": "Cohorte chirurgicale",
+"divergent": false,
+"refs": [
+"papagno2011"
+]
+}
+],
+"note": "Trajet : pôle temporal vers cortex orbitofrontal."
+},
+{
+"id": 16,
+"paire": "uf",
+"cote": "D",
+"nom": "Faisceau unciné",
+"court": "Unciné",
+"groupe": "Association",
+"couleur": "#b388ff",
+"fonctions": [
+{
+"texte": "Mémoire (après traumatisme crânien léger)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhu2019tcl"
+]
+},
+{
+"texte": "Régulation émotionnelle (indirect : dépression, trouble bipolaire)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion, cas-témoins)",
+"divergent": false,
+"refs": [
+"xu2023",
+"xu2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Comportement antisocial",
+"niveau": "A",
+"type": "Revue systématique (diffusion)",
+"divergent": true,
+"refs": [
+"waller2017"
+],
+"divergence": "Anomalies diffuses de la substance blanche, non spécifiques de ce faisceau ; résultats non concluants chez l'enfant."
+},
+{
+"texte": "Négligence spatiale gauche chronique",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"karnath2011"
+]
+}
+],
+"note": "Trajet : pôle temporal vers cortex orbitofrontal."
+},
+{
+"id": 17,
+"paire": "cingd",
+"cote": "G",
+"nom": "Cingulum dorsal",
+"court": "Cingulum dorsal",
+"groupe": "Association",
+"couleur": "#f06fc8",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Attention et cognition globale (petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Trouble cognitif vasculaire (maladie des petits vaisseaux)",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+},
+{
+"texte": "Manque du mot (hypersignaux vasculaires)",
+"niveau": "C",
+"type": "Cohorte",
+"divergent": false,
+"refs": [
+"hilal2021"
+]
+}
+],
+"note": "Trajet : cortex frontal médial vers cortex pariétal médial. Preuves surtout corrélatives (diffusion) ; peu de lésions isolées."
+},
+{
+"id": 18,
+"paire": "cingd",
+"cote": "D",
+"nom": "Cingulum dorsal",
+"court": "Cingulum dorsal",
+"groupe": "Association",
+"couleur": "#f06fc8",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Attention et cognition globale (petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Trouble cognitif vasculaire (maladie des petits vaisseaux)",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+}
+],
+"note": "Trajet : cortex frontal médial vers cortex pariétal médial. Preuves surtout corrélatives (diffusion) ; peu de lésions isolées."
+},
+{
+"id": 19,
+"paire": "cingh",
+"cote": "G",
+"nom": "Cingulum parahippocampique",
+"court": "Cingulum parahipp.",
+"groupe": "Association",
+"couleur": "#a0457d",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+}
+],
+"deficits": [
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Amnésie (lésion rétrospléniale)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"valenstein1987"
+]
+}
+],
+"note": "Trajet : cortex cingulaire postérieur vers lobe temporal médial. Les méta-analyses ne séparent pas le cingulum dorsal du parahippocampique."
+},
+{
+"id": 20,
+"paire": "cingh",
+"cote": "D",
+"nom": "Cingulum parahippocampique",
+"court": "Cingulum parahipp.",
+"groupe": "Association",
+"couleur": "#a0457d",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+}
+],
+"deficits": [
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Amnésie (lésion rétrospléniale)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"valenstein1987"
+]
+}
+],
+"note": "Trajet : cortex cingulaire postérieur vers lobe temporal médial. Les méta-analyses ne séparent pas le cingulum dorsal du parahippocampique."
+},
+{
+"id": 21,
+"paire": "cst",
+"cote": "G",
+"nom": "Faisceau corticospinal",
+"court": "Corticospinal",
+"groupe": "Projection",
+"couleur": "#2f6bff",
+"fonctions": [
+{
+"texte": "Commande motrice volontaire de l'hémicorps opposé",
+"niveau": "MA",
+"type": "Méta-analyse et revues systématiques",
+"divergent": false,
+"refs": [
+"jin2017",
+"forkel2022",
+"safa2026"
+]
+},
+{
+"texte": "Force du membre inférieur",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"loureiro2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Hémiparésie et récupération motrice",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": true,
+"refs": [
+"jin2017",
+"kolmos2025",
+"loureiro2025"
+],
+"divergence": "Chez les patients avec déficit sévère du bras, l'asymétrie du faisceau ne prédit pas le résultat moteur.",
+"refs_contre": [
+"hayward2017"
+]
+},
+{
+"texte": "Trouble de la marche",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": true,
+"refs": [
+"imura2021"
+],
+"divergence": "Une méta-analyse ne trouve pas de lien net en phase subaiguë, et un lien pronostique faible à 6 mois.",
+"refs_contre": [
+"vanhinsberg2025"
+]
+},
+{
+"texte": "Paralysie cérébrale unilatérale (AVC périnatal)",
+"niveau": "A",
+"type": "Méta-analyse",
+"divergent": false,
+"refs": [
+"baak2023"
+]
+},
+{
+"texte": "Parésie du membre supérieur",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"zhu2010",
+"feng2015",
+"lo2010",
+"frenkeltoledo2022",
+"khalilian2024",
+"olafson2024",
+"schwarz2025"
+]
+}
+],
+"note": "Trajet : cortex moteur, capsule interne, pied du pont, puis croisement bulbaire. Lien lésion-déficit le mieux établi."
+},
+{
+"id": 22,
+"paire": "cst",
+"cote": "D",
+"nom": "Faisceau corticospinal",
+"court": "Corticospinal",
+"groupe": "Projection",
+"couleur": "#2f6bff",
+"fonctions": [
+{
+"texte": "Commande motrice volontaire de l'hémicorps opposé",
+"niveau": "MA",
+"type": "Méta-analyse et revues systématiques",
+"divergent": false,
+"refs": [
+"jin2017",
+"forkel2022",
+"safa2026"
+]
+},
+{
+"texte": "Force du membre inférieur",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"loureiro2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Hémiparésie et récupération motrice",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": true,
+"refs": [
+"jin2017",
+"kolmos2025",
+"loureiro2025"
+],
+"divergence": "Chez les patients avec déficit sévère du bras, l'asymétrie du faisceau ne prédit pas le résultat moteur.",
+"refs_contre": [
+"hayward2017"
+]
+},
+{
+"texte": "Trouble de la marche",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": true,
+"refs": [
+"imura2021"
+],
+"divergence": "Une méta-analyse ne trouve pas de lien net en phase subaiguë, et un lien pronostique faible à 6 mois.",
+"refs_contre": [
+"vanhinsberg2025"
+]
+},
+{
+"texte": "Paralysie cérébrale unilatérale (AVC périnatal)",
+"niveau": "A",
+"type": "Méta-analyse",
+"divergent": false,
+"refs": [
+"baak2023"
+]
+},
+{
+"texte": "Parésie du membre supérieur",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"zhu2010",
+"feng2015",
+"lo2010",
+"frenkeltoledo2022",
+"khalilian2024",
+"olafson2024",
+"schwarz2025"
+]
+}
+],
+"note": "Trajet : cortex moteur, capsule interne, pied du pont, puis croisement bulbaire. Lien lésion-déficit le mieux établi."
+},
+{
+"id": 23,
+"paire": "cbt",
+"cote": "G",
+"nom": "Faisceau corticobulbaire (corticonucléaire)",
+"court": "Corticobulbaire",
+"groupe": "Projection",
+"couleur": "#5cc8ff",
+"fonctions": [
+{
+"texte": "Articulation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Commande de la déglutition",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+}
+],
+"deficits": [
+{
+"texte": "Dysphagie",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+},
+{
+"texte": "Dysarthrie",
+"niveau": "C",
+"type": "Cohortes et série de cas",
+"divergent": false,
+"refs": [
+"urban2006",
+"yim2013",
+"urban1999"
+]
+},
+{
+"texte": "Paralysie faciale centrale",
+"niveau": "C",
+"type": "Cas-témoins et cas rapportés",
+"divergent": false,
+"refs": [
+"yildiz2005",
+"wolf2019"
+]
+}
+],
+"note": "Trajet : cortex moteur de la face vers noyaux des nerfs crâniens. Souvent étudié avec le faisceau corticospinal, sans séparation nette."
+},
+{
+"id": 24,
+"paire": "cbt",
+"cote": "D",
+"nom": "Faisceau corticobulbaire (corticonucléaire)",
+"court": "Corticobulbaire",
+"groupe": "Projection",
+"couleur": "#5cc8ff",
+"fonctions": [
+{
+"texte": "Articulation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Commande de la déglutition",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+}
+],
+"deficits": [
+{
+"texte": "Dysphagie",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"alvar2021"
+]
+},
+{
+"texte": "Dysarthrie",
+"niveau": "C",
+"type": "Cohortes et série de cas",
+"divergent": false,
+"refs": [
+"urban2006",
+"yim2013",
+"urban1999"
+]
+},
+{
+"texte": "Paralysie faciale centrale",
+"niveau": "C",
+"type": "Cas-témoins et cas rapportés",
+"divergent": false,
+"refs": [
+"yildiz2005",
+"wolf2019"
+]
+}
+],
+"note": "Trajet : cortex moteur de la face vers noyaux des nerfs crâniens. Souvent étudié avec le faisceau corticospinal, sans séparation nette."
+},
+{
+"id": 25,
+"paire": "cpt",
+"cote": "G",
+"nom": "Faisceaux corticopontiques",
+"court": "Corticopontiques",
+"groupe": "Projection",
+"couleur": "#7986cb",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Hémiparésie ataxique",
+"niveau": "C",
+"type": "Cohortes",
+"divergent": false,
+"refs": [
+"moulin1995",
+"hiraga2007",
+"ko2021"
+]
+},
+{
+"texte": "Ataxie des membres du côté opposé (lésion du pont)",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"marx2008"
+]
+},
+{
+"texte": "Dysarthrie et main malhabile",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"schmahmann2004",
+"kim1995"
+]
+}
+],
+"note": "Trajet : cortex vers noyaux du pont, puis cervelet opposé. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 26,
+"paire": "cpt",
+"cote": "D",
+"nom": "Faisceaux corticopontiques",
+"court": "Corticopontiques",
+"groupe": "Projection",
+"couleur": "#7986cb",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Hémiparésie ataxique",
+"niveau": "C",
+"type": "Cohortes",
+"divergent": false,
+"refs": [
+"moulin1995",
+"hiraga2007",
+"ko2021"
+]
+},
+{
+"texte": "Ataxie des membres du côté opposé (lésion du pont)",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"marx2008"
+]
+},
+{
+"texte": "Dysarthrie et main malhabile",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"schmahmann2004",
+"kim1995"
+]
+}
+],
+"note": "Trajet : cortex vers noyaux du pont, puis cervelet opposé. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 27,
+"paire": "atr",
+"cote": "G",
+"nom": "Radiation thalamique antérieure",
+"court": "Radiation thal. ant.",
+"groupe": "Projection",
+"couleur": "#d4a017",
+"fonctions": [
+{
+"texte": "Contrôle de la production verbale",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Cognition globale (maladie des petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Ralentissement et trouble exécutif (petits vaisseaux)",
+"niveau": "B",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"duering2011",
+"duering2014",
+"biesbroek2013",
+"biesbroek2016",
+"coenen2023",
+"coenen2024"
+]
+},
+{
+"texte": "Trouble sémantique",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": false,
+"refs": [
+"han2013",
+"mirman2015"
+]
+},
+{
+"texte": "Confusion, aboulie, amnésie (infarctus du genou capsulaire)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"tatemichi1992",
+"kumral2022"
+]
+}
+],
+"note": "Trajet : thalamus antérieur et médiodorsal vers cortex préfrontal, par le bras antérieur de la capsule interne."
+},
+{
+"id": 28,
+"paire": "atr",
+"cote": "D",
+"nom": "Radiation thalamique antérieure",
+"court": "Radiation thal. ant.",
+"groupe": "Projection",
+"couleur": "#d4a017",
+"fonctions": [
+{
+"texte": "Cognition globale (maladie des petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+}
+],
+"deficits": [
+{
+"texte": "Ralentissement et trouble exécutif (petits vaisseaux)",
+"niveau": "B",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": true,
+"refs": [
+"duering2011",
+"duering2014",
+"biesbroek2013",
+"biesbroek2016",
+"coenen2023",
+"camerino2021"
+],
+"divergence": "Une étude de 1568 patients après AVC ne retrouve pas l'association à droite.",
+"refs_contre": [
+"coenen2024"
+]
+},
+{
+"texte": "Confusion, aboulie, amnésie (infarctus du genou capsulaire)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"tatemichi1992",
+"kumral2022"
+]
+}
+],
+"note": "Trajet : thalamus antérieur et médiodorsal vers cortex préfrontal, par le bras antérieur de la capsule interne."
+},
+{
+"id": 29,
+"paire": "str",
+"cote": "G",
+"nom": "Radiation thalamique supérieure",
+"court": "Radiation thal. sup.",
+"groupe": "Projection",
+"couleur": "#8d6e63",
+"fonctions": [
+{
+"texte": "Sensibilité de l'hémicorps opposé",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Articulation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Déficit sensitif et proprioceptif",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": true,
+"refs": [
+"meyer2016",
+"hassa2023"
+],
+"divergence": "Une étude ne trouve pas de lien entre la voie thalamo-corticale et la proprioception.",
+"refs_contre": [
+"schwarz2025"
+]
+}
+],
+"note": "Trajet : thalamus vers cortex moteur et somesthésique."
+},
+{
+"id": 30,
+"paire": "str",
+"cote": "D",
+"nom": "Radiation thalamique supérieure",
+"court": "Radiation thal. sup.",
+"groupe": "Projection",
+"couleur": "#8d6e63",
+"fonctions": [
+{
+"texte": "Sensibilité de l'hémicorps opposé",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+},
+{
+"texte": "Articulation de la parole",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Négligence spatiale gauche",
+"niveau": "A",
+"type": "Méta-analyse de cartographies lésionnelles",
+"divergent": true,
+"refs": [
+"chechlacz2012"
+],
+"divergence": "Une revue de 34 études trouve des corrélats lésionnels très variables selon les tests et les formes de négligence.",
+"refs_contre": [
+"moore2023"
+]
+},
+{
+"texte": "Déficit sensitif et proprioceptif",
+"niveau": "B",
+"type": "Plusieurs études lésion-symptôme concordantes",
+"divergent": true,
+"refs": [
+"meyer2016",
+"hassa2023"
+],
+"divergence": "Une étude ne trouve pas de lien entre la voie thalamo-corticale et la proprioception.",
+"refs_contre": [
+"schwarz2025"
+]
+}
+],
+"note": "Trajet : thalamus vers cortex moteur et somesthésique."
+},
+{
+"id": 31,
+"paire": "or",
+"cote": "G",
+"nom": "Radiations optiques",
+"court": "Radiations optiques",
+"groupe": "Projection",
+"couleur": "#ffee58",
+"fonctions": [
+{
+"texte": "Vision du champ visuel opposé",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025",
+"vanbaarsen2009"
+]
+}
+],
+"deficits": [
+{
+"texte": "Amputation du champ visuel après chirurgie temporale",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"vanbaarsen2009",
+"xu2020",
+"rangwala2024"
+]
+},
+{
+"texte": "Hémianopsie latérale homonyme opposée",
+"niveau": "C",
+"type": "Cohortes",
+"divergent": false,
+"refs": [
+"zhang2006",
+"kim2022"
+]
+},
+{
+"texte": "Moindre vision résiduelle dans le champ aveugle",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"willis2025"
+]
+}
+],
+"note": "Trajet : corps géniculé latéral vers cortex visuel primaire ; les fibres antérieures forment la boucle de Meyer."
+},
+{
+"id": 32,
+"paire": "or",
+"cote": "D",
+"nom": "Radiations optiques",
+"court": "Radiations optiques",
+"groupe": "Projection",
+"couleur": "#ffee58",
+"fonctions": [
+{
+"texte": "Vision du champ visuel opposé",
+"niveau": "MA",
+"type": "Stimulation peropératoire (méta-analyse)",
+"divergent": false,
+"refs": [
+"alexandratou2025",
+"vanbaarsen2009"
+]
+}
+],
+"deficits": [
+{
+"texte": "Amputation du champ visuel après chirurgie temporale",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"vanbaarsen2009",
+"xu2020",
+"rangwala2024"
+]
+},
+{
+"texte": "Hémianopsie latérale homonyme opposée",
+"niveau": "C",
+"type": "Cohortes",
+"divergent": false,
+"refs": [
+"zhang2006",
+"kim2022"
+]
+},
+{
+"texte": "Moindre vision résiduelle dans le champ aveugle",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"willis2025"
+]
+},
+{
+"texte": "Erreur de pointage dans le champ visuel gauche",
+"niveau": "C",
+"type": "Une seule étude (déconnexion)",
+"divergent": false,
+"refs": [
+"smits2026"
+]
+}
+],
+"note": "Trajet : corps géniculé latéral vers cortex visuel primaire ; les fibres antérieures forment la boucle de Meyer."
+},
+{
+"id": 33,
+"paire": "ar",
+"cote": "G",
+"nom": "Radiations acoustiques",
+"court": "Radiations acoustiques",
+"groupe": "Projection",
+"couleur": "#ef9a9a",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Trouble de la discrimination des sons de l'oreille opposée",
+"niveau": "C",
+"type": "Cas-témoins",
+"divergent": false,
+"refs": [
+"biedermann2008"
+]
+},
+{
+"texte": "Surdité ou agnosie auditive (lésions bilatérales surtout)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"wakabayashi1999",
+"kazui1990",
+"suh2012"
+]
+}
+],
+"note": "Trajet : corps géniculé médial vers cortex auditif. Aucune synthèse sur sa fonction. Une lésion unilatérale passe souvent inaperçue."
+},
+{
+"id": 34,
+"paire": "ar",
+"cote": "D",
+"nom": "Radiations acoustiques",
+"court": "Radiations acoustiques",
+"groupe": "Projection",
+"couleur": "#ef9a9a",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Trouble de la discrimination des sons de l'oreille opposée",
+"niveau": "C",
+"type": "Cas-témoins",
+"divergent": false,
+"refs": [
+"biedermann2008"
+]
+},
+{
+"texte": "Surdité ou agnosie auditive (lésions bilatérales surtout)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"wakabayashi1999",
+"kazui1990",
+"suh2012"
+]
+}
+],
+"note": "Trajet : corps géniculé médial vers cortex auditif. Aucune synthèse sur sa fonction. Une lésion unilatérale passe souvent inaperçue."
+},
+{
+"id": 35,
+"paire": "fx",
+"cote": "G",
+"nom": "Fornix",
+"court": "Fornix",
+"groupe": "Projection",
+"couleur": "#ff5252",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Cognition (sclérose en plaques)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"mirmosayyeb2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Amnésie antérograde aiguë",
+"niveau": "A",
+"type": "Revue systématique de cas",
+"divergent": false,
+"refs": [
+"mazzacane2024"
+]
+},
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+}
+],
+"note": "Trajet : hippocampe vers corps mamillaires (circuit de Papez). L'amnésie aiguë est surtout d'origine vasculaire dans les cas publiés."
+},
+{
+"id": 36,
+"paire": "fx",
+"cote": "D",
+"nom": "Fornix",
+"court": "Fornix",
+"groupe": "Projection",
+"couleur": "#ff5252",
+"fonctions": [
+{
+"texte": "Mémoire épisodique",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+},
+{
+"texte": "Cognition (sclérose en plaques)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"mirmosayyeb2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Amnésie antérograde aiguë",
+"niveau": "A",
+"type": "Revue systématique de cas",
+"divergent": false,
+"refs": [
+"mazzacane2024"
+]
+},
+{
+"texte": "Trouble de la mémoire après traumatisme ou AVC",
+"niveau": "A",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"verhulst2023"
+]
+}
+],
+"note": "Trajet : hippocampe vers corps mamillaires (circuit de Papez). L'amnésie aiguë est surtout d'origine vasculaire dans les cas publiés."
+},
+{
+"id": 37,
+"paire": "ml",
+"cote": "G",
+"nom": "Lemnisque médian et projection somesthésique",
+"court": "Lemnisque médian",
+"groupe": "Projection",
+"couleur": "#26a69a",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Déficit de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Une seule étude (déconnexion)",
+"divergent": false,
+"refs": [
+"kaeja2026"
+]
+},
+{
+"texte": "Séquelles sensitives (infarctus bulbaire médian)",
+"niveau": "C",
+"type": "Cohorte",
+"divergent": false,
+"refs": [
+"kim1999"
+]
+},
+{
+"texte": "AVC sensitif pur (pont paramédian dorsal)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"kim1997",
+"brigo2012",
+"lee2001"
+]
+}
+],
+"note": "Trajet : bulbe vers thalamus, puis cortex somesthésique ; tact fin, vibration, position. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 38,
+"paire": "ml",
+"cote": "D",
+"nom": "Lemnisque médian et projection somesthésique",
+"court": "Lemnisque médian",
+"groupe": "Projection",
+"couleur": "#26a69a",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Déficit de la position du membre (proprioception)",
+"niveau": "C",
+"type": "Une seule étude (déconnexion)",
+"divergent": false,
+"refs": [
+"kaeja2026"
+]
+},
+{
+"texte": "Séquelles sensitives (infarctus bulbaire médian)",
+"niveau": "C",
+"type": "Cohorte",
+"divergent": false,
+"refs": [
+"kim1999"
+]
+},
+{
+"texte": "AVC sensitif pur (pont paramédian dorsal)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"kim1997",
+"brigo2012",
+"lee2001"
+]
+}
+],
+"note": "Trajet : bulbe vers thalamus, puis cortex somesthésique ; tact fin, vibration, position. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 39,
+"paire": "drtt",
+"cote": "G",
+"nom": "Voie dentato-rubro-thalamique",
+"court": "Dentato-rubro-thal.",
+"groupe": "Cérébelleux",
+"couleur": "#66bb6a",
+"fonctions": [
+{
+"texte": "Contrôle du tremblement (cible thérapeutique)",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"mendelson2025",
+"wang2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Mutisme cérébelleux après chirurgie (enfant)",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"obdeijn2025",
+"pettersson2022"
+]
+},
+{
+"texte": "Ataxie bilatérale (lésion ponto-mésencéphalique)",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"marx2008"
+]
+},
+{
+"texte": "Tremblement de Holmes",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"joutsa2019",
+"raina2016"
+]
+}
+],
+"note": "Le côté est celui de l'hémisphère cérébral. Ce faisceau gauche naît du cervelet droit et croise dans le mésencéphale : avant le croisement, les signes sont du côté du cervelet atteint. Tracé arrêté au thalamus pour cette app : dans l'atlas d'origine, les fibres continuent jusqu'au cortex frontal."
+},
+{
+"id": 40,
+"paire": "drtt",
+"cote": "D",
+"nom": "Voie dentato-rubro-thalamique",
+"court": "Dentato-rubro-thal.",
+"groupe": "Cérébelleux",
+"couleur": "#66bb6a",
+"fonctions": [
+{
+"texte": "Contrôle du tremblement (cible thérapeutique)",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"mendelson2025",
+"wang2025"
+]
+}
+],
+"deficits": [
+{
+"texte": "Mutisme cérébelleux après chirurgie (enfant)",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"obdeijn2025",
+"pettersson2022"
+]
+},
+{
+"texte": "Ataxie bilatérale (lésion ponto-mésencéphalique)",
+"niveau": "C",
+"type": "Une seule étude lésion-symptôme",
+"divergent": false,
+"refs": [
+"marx2008"
+]
+},
+{
+"texte": "Tremblement de Holmes",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"joutsa2019",
+"raina2016"
+]
+}
+],
+"note": "Le côté est celui de l'hémisphère cérébral. Ce faisceau droit naît du cervelet gauche et croise dans le mésencéphale : avant le croisement, les signes sont du côté du cervelet atteint. Tracé arrêté au thalamus pour cette app : dans l'atlas d'origine, les fibres continuent jusqu'au cortex frontal."
+},
+{
+"id": 41,
+"paire": "icp",
+"cote": "G",
+"nom": "Pédoncule cérébelleux inférieur",
+"court": "Pédoncule cbx inf.",
+"groupe": "Cérébelleux",
+"couleur": "#aed581",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Ataxie des membres du même côté",
+"niveau": "C",
+"type": "Une étude lésion-symptôme, cohorte, cas-témoins",
+"divergent": false,
+"refs": [
+"marx2008",
+"deluca2007",
+"jang2020"
+]
+},
+{
+"texte": "Syndrome vestibulaire aigu, latéropulsion",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"choi2015",
+"lee2015"
+]
+}
+],
+"note": "Trajet : moelle et bulbe vers cervelet du même côté. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 42,
+"paire": "icp",
+"cote": "D",
+"nom": "Pédoncule cérébelleux inférieur",
+"court": "Pédoncule cbx inf.",
+"groupe": "Cérébelleux",
+"couleur": "#aed581",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Ataxie des membres du même côté",
+"niveau": "C",
+"type": "Une étude lésion-symptôme, cohorte, cas-témoins",
+"divergent": false,
+"refs": [
+"marx2008",
+"deluca2007",
+"jang2020"
+]
+},
+{
+"texte": "Syndrome vestibulaire aigu, latéropulsion",
+"niveau": "D",
+"type": "Séries de cas",
+"divergent": false,
+"refs": [
+"choi2015",
+"lee2015"
+]
+}
+],
+"note": "Trajet : moelle et bulbe vers cervelet du même côté. Aucune synthèse sur sa fonction propre."
+},
+{
+"id": 43,
+"paire": "ccmin",
+"cote": "",
+"nom": "Corps calleux : petit forceps (genou)",
+"court": "Petit forceps",
+"groupe": "Commissural",
+"couleur": "#ff7043",
+"fonctions": [
+{
+"texte": "Mémoire (après traumatisme crânien léger)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhu2019tcl"
+]
+},
+{
+"texte": "Cognition (sclérose en plaques)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"welton2015"
+]
+}
+],
+"deficits": [
+{
+"texte": "Syndrome de déconnexion calleuse après callosotomie",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"blihar2026"
+]
+},
+{
+"texte": "Ralentissement et trouble exécutif (petits vaisseaux)",
+"niveau": "B",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": true,
+"refs": [
+"duering2011",
+"duering2014",
+"biesbroek2016",
+"camerino2021"
+],
+"divergence": "Une étude de 516 patients ne retrouve pas le lien avec la vitesse de traitement.",
+"refs_contre": [
+"biesbroek2013"
+]
+}
+],
+"note": "Trajet : relie les cortex préfrontaux par le genou. Déconnexion chez 9 % des patients après callosotomie antérieure, 20 % si elle est totale."
+},
+{
+"id": 44,
+"paire": "cccorps",
+"cote": "",
+"nom": "Corps calleux : tronc",
+"court": "Tronc du corps calleux",
+"groupe": "Commissural",
+"couleur": "#e8e4dc",
+"fonctions": [
+{
+"texte": "Fonctions exécutives, attention et vitesse",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhang2019tc",
+"xie2022",
+"tabibian2025"
+]
+},
+{
+"texte": "Mémoire (maladie des petits vaisseaux)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"xie2022"
+]
+},
+{
+"texte": "Latéralisation hémisphérique du langage",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"andrulyte2026"
+]
+}
+],
+"deficits": [
+{
+"texte": "Syndrome de déconnexion calleuse après callosotomie",
+"niveau": "A",
+"type": "Méta-analyse ou revue systématique",
+"divergent": false,
+"refs": [
+"blihar2026",
+"ye2021",
+"awad2022"
+]
+},
+{
+"texte": "Main étrangère ou anarchique",
+"niveau": "A",
+"type": "Revue systématique de cas",
+"divergent": false,
+"refs": [
+"cardile2026"
+]
+},
+{
+"texte": "Trouble cognitif après infarctus calleux",
+"niveau": "C",
+"type": "Cas-témoins",
+"divergent": true,
+"refs": [
+"huang2015"
+],
+"divergence": "Dans deux séries, la plupart des infarctus calleux donnent des signes non spécifiques.",
+"refs_contre": [
+"zhang2019cc",
+"li2015cc"
+]
+},
+{
+"texte": "Apraxie de la main gauche",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"morihara2021",
+"verstichel2000"
+]
+}
+],
+"note": "Trajet : relie les cortex frontaux et pariétaux. Les méta-analyses portent souvent sur le corps calleux entier."
+},
+{
+"id": 45,
+"paire": "cctap",
+"cote": "",
+"nom": "Corps calleux : tapetum (splénium temporal)",
+"court": "Tapetum",
+"groupe": "Commissural",
+"couleur": "#ab47bc",
+"fonctions": [],
+"deficits": [],
+"note": "Trajet : relie les lobes temporaux et pariétaux par le splénium. Aucune synthèse ni étude lésionnelle propre à ce faisceau n'a été trouvée."
+},
+{
+"id": 46,
+"paire": "ccmaj",
+"cote": "",
+"nom": "Corps calleux : grand forceps (splénium occipital)",
+"court": "Grand forceps",
+"groupe": "Commissural",
+"couleur": "#7e57c2",
+"fonctions": [
+{
+"texte": "Mémoire (après traumatisme crânien léger)",
+"niveau": "MA",
+"type": "Méta-analyse (diffusion)",
+"divergent": false,
+"refs": [
+"zhu2019tcl"
+]
+},
+{
+"texte": "Calcul",
+"niveau": "RS",
+"type": "Revue systématique",
+"divergent": false,
+"refs": [
+"matejko2015"
+]
+}
+],
+"deficits": [
+{
+"texte": "Ralentissement du traitement (petits vaisseaux)",
+"niveau": "B",
+"type": "Cartographie des hypersignaux et lacunes",
+"divergent": false,
+"refs": [
+"coenen2023",
+"coenen2024",
+"linortner2020"
+]
+},
+{
+"texte": "Alexie sans agraphie (avec lésion occipitale gauche)",
+"niveau": "C",
+"type": "Cas-témoins et cas rapportés",
+"divergent": false,
+"refs": [
+"shapiro2024",
+"sheetal2019",
+"quint1992"
+]
+},
+{
+"texte": "Hémialexie gauche",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"sugishita1986"
+]
+}
+],
+"note": "Trajet : relie les lobes occipitaux par le splénium."
+},
+{
+"id": 47,
+"paire": "ca",
+"cote": "",
+"nom": "Commissure antérieure",
+"court": "Commissure antérieure",
+"groupe": "Commissural",
+"couleur": "#ffd180",
+"fonctions": [],
+"deficits": [],
+"note": "Trajet : relie les lobes temporaux et les régions olfactives. Aucune synthèse ni étude lésionnelle propre à ce faisceau n'a été trouvée."
+},
+{
+"id": 48,
+"paire": "mcp",
+"cote": "",
+"nom": "Pédoncule cérébelleux moyen",
+"court": "Pédoncule cbx moyen",
+"groupe": "Cérébelleux",
+"couleur": "#4db6ac",
+"fonctions": [],
+"deficits": [
+{
+"texte": "Mutisme cérébelleux après chirurgie (enfant)",
+"niveau": "A",
+"type": "Revue systématique",
+"divergent": true,
+"refs": [
+"obdeijn2025"
+],
+"divergence": "Atteinte moins constante que celle du pédoncule supérieur ; pas de différence de diffusion avant l'opération."
+},
+{
+"texte": "Ataxie",
+"niveau": "C",
+"type": "Une étude lésion-symptôme, une cohorte",
+"divergent": false,
+"refs": [
+"picelli2017",
+"ko2021"
+]
+},
+{
+"texte": "Vertige, dysarthrie, ataxie, surdité (infarctus)",
+"niveau": "D",
+"type": "Cas rapportés",
+"divergent": false,
+"refs": [
+"zhou2020",
+"roquer1998",
+"kataoka2011"
+]
+}
+],
+"note": "Trajet : noyaux du pont vers cervelet opposé ; territoire de l'AICA surtout. Aucune synthèse sur sa fonction propre."
+}
+],
+"references": {
+"alexandratou2025": {
+"citation": "Alexandratou A, Sefcikova V, Elmalem MS et al. A probabilistic map of motor and cognitive functions: a meta-analysis of 4325 stimulation sites. Brain Struct Funct. 2025;230(9):178.",
+"pmid": "41222749",
+"doi": "10.1007/s00429-025-03015-2",
+"type": "article",
+"etude": "méta-analyse"
+},
+"alvar2021": {
+"citation": "Alvar A, Hahn Arkenberg R, McGowan B et al. The Role of White Matter in the Neural Control of Swallowing: A Systematic Review. Front Hum Neurosci. 2021;15:628424.",
+"pmid": "34262441",
+"doi": "10.3389/fnhum.2021.628424",
+"type": "article",
+"etude": "revue systématique"
+},
+"alyahya2020": {
+"citation": "Alyahya RSW, Halai AD, Conroy P et al. A unified model of post-stroke language deficits including discourse production and their neural correlates. Brain. 2020;143(5):1541-1554.",
+"pmid": "32330940",
+"doi": "10.1093/brain/awaa074",
+"type": "article",
+"etude": "LSM"
+},
+"andrulyte2026": {
+"citation": "Andrulyte I, Demirkan E, Branzi FM et al. Does white matter structure relate to hemispheric language lateralization? A systematic review. Brain Commun. 2026;8(1):fcag009.",
+"pmid": "41695754",
+"doi": "10.1093/braincomms/fcag009",
+"type": "article",
+"etude": "revue systématique"
+},
+"awad2022": {
+"citation": "Awad AJ, Kaiser KN. Laser ablation for corpus callosotomy: Systematic review and pooled analysis. Seizure. 2022;96:137-141.",
+"pmid": "35245877",
+"doi": "10.1016/j.seizure.2022.02.002",
+"type": "article",
+"etude": "revue systématique"
+},
+"baak2023": {
+"citation": "Baak LM, van der Aa NE, Verhagen AAE et al. Early predictors of neurodevelopment after perinatal arterial ischemic stroke: a systematic review and meta-analysis. Pediatr Res. 2023;94(1):20-33.",
+"pmid": "36575364",
+"doi": "10.1038/s41390-022-02433-w",
+"type": "article",
+"etude": "méta-analyse"
+},
+"baboyan2021": {
+"citation": "Baboyan V, Basilakos A, Yourganov G et al. Isolating the white matter circuitry of the dorsal language stream: Connectome-Symptom Mapping in stroke induced aphasia. Hum Brain Mapp. 2021;42(17):5689-5702.",
+"pmid": "34469044",
+"doi": "10.1002/hbm.25647",
+"type": "article",
+"etude": "LSM"
+},
+"baldo2012": {
+"citation": "Baldo JV, Katseff S, Dronkers NF. Brain Regions Underlying Repetition and Auditory-Verbal Short-term Memory Deficits in Aphasia: Evidence from Voxel-based Lesion Symptom Mapping. Aphasiology. 2012;26(3-4):338-354.",
+"pmid": "24976669",
+"doi": "10.1080/02687038.2011.602391",
+"type": "article",
+"etude": "LSM"
+},
+"basilakos2014": {
+"citation": "Basilakos A, Fillmore PT, Rorden C et al. Regional white matter damage predicts speech fluency in chronic post-stroke aphasia. Front Hum Neurosci. 2014;8:845.",
+"pmid": "25368572",
+"doi": "10.3389/fnhum.2014.00845",
+"type": "article",
+"etude": "LSM"
+},
+"biedermann2008": {
+"citation": "Biedermann F, Bungert P, Dorrscheidt GJ et al. Central auditory impairment in unilateral diencephalic and telencephalic lesions. Audiol Neurootol. 2008;13(2):123-44.",
+"pmid": "18057870",
+"doi": "10.1159/000111784",
+"type": "article",
+"etude": "cas-témoins"
+},
+"biesbroek2013": {
+"citation": "Biesbroek JM, Kuijf HJ, van der Graaf Y et al. Association between subcortical vascular lesion location and cognition: a voxel-based and tract-based lesion-symptom mapping study. The SMART-MR study. PLoS One. 2013;8(4):e60541.",
+"pmid": "23593238",
+"doi": "10.1371/journal.pone.0060541",
+"type": "article",
+"etude": "LSM"
+},
+"biesbroek2016": {
+"citation": "Biesbroek JM, Weaver NA, Hilal S et al. Impact of Strategically Located White Matter Hyperintensities on Cognition in Memory Clinic Patients with Small Vessel Disease. PLoS One. 2016;11(11):e0166261.",
+"pmid": "27824925",
+"doi": "10.1371/journal.pone.0166261",
+"type": "article",
+"etude": "LSM"
+},
+"biondo2024": {
+"citation": "Biondo N, Ivanova MV, Pracar AL et al. Mapping sentence comprehension and syntactic complexity: evidence from 131 stroke survivors. Brain Commun. 2024;6(6):fcae379.",
+"pmid": "39554380",
+"doi": "10.1093/braincomms/fcae379",
+"type": "article",
+"etude": "LSM"
+},
+"blihar2026": {
+"citation": "Blihar D, Assi J, Breininger L et al. Callosotomy Outcomes: A Meta-Analysis. World Neurosurg. 2026;205:124605.",
+"pmid": "41192505",
+"doi": "10.1016/j.wneu.2025.124605",
+"type": "article",
+"etude": "méta-analyse"
+},
+"bonada2026": {
+"citation": "Bonada M, Curatoli C, Anzano G et al. Spatial neglect in parietal glioma patients: what do we know? a systematic review. Acta Neurochir (Wien). 2026;168(1).",
+"pmid": "42050205",
+"doi": "10.1007/s00701-026-06875-7",
+"type": "article",
+"etude": "revue systématique"
+},
+"briggs2021": {
+"citation": "Briggs RG, Allan PG, Poologaindran A et al. The Frontal Aslant Tract and Supplementary Motor Area Syndrome: Moving towards a Connectomic Initiation Axis. Cancers (Basel). 2021;13(5).",
+"pmid": "33807749",
+"doi": "10.3390/cancers13051116",
+"type": "article",
+"etude": "cohorte"
+},
+"brigo2012": {
+"citation": "Brigo F, Tomelleri G, Bovi P et al. Hemiparesthesias in lacunar pontine ischemic stroke. Neurol Sci. 2012;33(3):619-21.",
+"pmid": "21910003",
+"doi": "10.1007/s10072-011-0773-3",
+"type": "article",
+"etude": "cas"
+},
+"burkhardt2023": {
+"citation": "Burkhardt E, Zemmoura I, Hirsch F et al. The central role of the left inferior longitudinal fasciculus in the face-name retrieval network. Hum Brain Mapp. 2023;44(8):3254-3270.",
+"pmid": "37051699",
+"doi": "10.1002/hbm.26279",
+"type": "article",
+"etude": "LSM"
+},
+"camerino2021": {
+"citation": "Camerino I, Sierpowska J, Reid A et al. White matter hyperintensities at critical crossroads for executive function and verbal abilities in small vessel disease. Hum Brain Mapp. 2021;42(4):993-1002.",
+"pmid": "33231360",
+"doi": "10.1002/hbm.25273",
+"type": "article",
+"etude": "LSM"
+},
+"cardile2026": {
+"citation": "Cardile D, Campana S, Vicario CM et al. Post‑stroke disorders of ownership and agency, alien/anarchic hand syndrome: A longitudinal case analysis and systematic review. Clin Neuropsychol. 2026;40(6):1760-1778.",
+"pmid": "41045212",
+"doi": "10.1080/13854046.2025.2557973",
+"type": "article",
+"etude": "revue systématique"
+},
+"chechlacz2012": {
+"citation": "Chechlacz M, Rotshtein P, Humphreys GW. Neuroanatomical Dissections of Unilateral Visual Neglect Symptoms: ALE Meta-Analysis of Lesion-Symptom Mapping. Front Hum Neurosci. 2012;6:230.",
+"pmid": "22907997",
+"doi": "10.3389/fnhum.2012.00230",
+"type": "article",
+"etude": "méta-analyse"
+},
+"chilvers2022": {
+"citation": "Chilvers MJ, Low TA, Dukelow SP. Beyond the Dorsal Column Medial Lemniscus in Proprioception and Stroke: A White Matter Investigation. Brain Sci. 2022;12(12).",
+"pmid": "36552111",
+"doi": "10.3390/brainsci12121651",
+"type": "article",
+"etude": "cohorte"
+},
+"choi2015": {
+"citation": "Choi JH, Seo JD, Choi YR et al. Inferior cerebellar peduncular lesion causes a distinct vestibular syndrome. Eur J Neurol. 2015;22(7):1062-7.",
+"pmid": "25847359",
+"doi": "10.1111/ene.12705",
+"type": "article",
+"etude": "cas"
+},
+"cipolotti2020": {
+"citation": "Cipolotti L, Molenberghs P, Dominguez J et al. Fluency and rule breaking behaviour in the frontal cortex. Neuropsychologia. 2020;137:107308.",
+"pmid": "31866432",
+"doi": "10.1016/j.neuropsychologia.2019.107308",
+"type": "article",
+"etude": "LSM"
+},
+"cocquyt2020": {
+"citation": "Cocquyt EM, Lanckmans E, van Mierlo P et al. The white matter architecture underlying semantic processing: A systematic review. Neuropsychologia. 2020;136:107182.",
+"pmid": "31568774",
+"doi": "10.1016/j.neuropsychologia.2019.107182",
+"type": "article",
+"etude": "revue systématique"
+},
+"coenen2023": {
+"citation": "Coenen M, Kuijf HJ, Huenges Wajer IMC et al. Strategic white matter hyperintensity locations for cognitive impairment: A multicenter lesion-symptom mapping study in 3525 memory clinic patients. Alzheimers Dement. 2023;19(6):2420-2432.",
+"pmid": "36504357",
+"doi": "10.1002/alz.12827",
+"type": "article",
+"etude": "LSM"
+},
+"coenen2024": {
+"citation": "Coenen M, de Kort FA, Weaver NA et al. Strategic white matter hyperintensity locations associated with post-stroke cognitive impairment: A multicenter study in 1568 stroke patients. Int J Stroke. 2024;19(8):916-924.",
+"pmid": "38651756",
+"doi": "10.1177/17474930241252530",
+"type": "article",
+"etude": "LSM"
+},
+"coll2024": {
+"citation": "Coll SY, Marti E, Doganci N et al. The disengagement deficit after right-hemisphere damage: Distinct roles of lateral frontal and parietal damage. Brain Res Bull. 2024;214:111003.",
+"pmid": "38852652",
+"doi": "10.1016/j.brainresbull.2024.111003",
+"type": "article",
+"etude": "LSM"
+},
+"decramer2019": {
+"citation": "Decramer T, Premereur E, Lagae L et al. Patient MW: transient visual hemi-agnosia. J Neurol. 2019;266(3):691-698.",
+"pmid": "30617908",
+"doi": "10.1007/s00415-019-09188-1",
+"type": "article",
+"etude": "cas"
+},
+"deluca2007": {
+"citation": "Deluca C, Tinazzi M, Bovi P et al. Limb ataxia and proximal intracranial territory brain infarcts: clinical and topographical correlations. J Neurol Neurosurg Psychiatry. 2007;78(8):832-5.",
+"pmid": "17210622",
+"doi": "10.1136/jnnp.2006.105908",
+"type": "article",
+"etude": "cohorte"
+},
+"ding2023": {
+"citation": "Ding J, Middleton EL, Mirman D. Impaired discourse content in aphasia is associated with frontal white matter damage. Brain Commun. 2023;5(6):fcad310.",
+"pmid": "38025278",
+"doi": "10.1093/braincomms/fcad310",
+"type": "article",
+"etude": "LSM"
+},
+"duering2011": {
+"citation": "Duering M, Zieren N, Hervé D et al. Strategic role of frontal white matter tracts in vascular cognitive impairment: a voxel-based lesion-symptom mapping study in CADASIL. Brain. 2011;134(Pt 8):2366-75.",
+"pmid": "21764819",
+"doi": "10.1093/brain/awr169",
+"type": "article",
+"etude": "LSM"
+},
+"duering2014": {
+"citation": "Duering M, Gesierich B, Seiler S et al. Strategic white matter tracts for processing speed deficits in age-related small vessel disease. Neurology. 2014;82(22):1946-50.",
+"pmid": "24793184",
+"doi": "10.1212/WNL.0000000000000475",
+"type": "article",
+"etude": "LSM"
+},
+"epelbaum2008": {
+"citation": "Epelbaum S, Pinel P, Gaillard R et al. Pure alexia as a disconnection syndrome: new diffusion imaging evidence for an old concept. Cortex. 2008;44(8):962-74.",
+"pmid": "18586235",
+"doi": "10.1016/j.cortex.2008.05.003",
+"type": "article",
+"etude": "cas"
+},
+"feng2015": {
+"citation": "Feng W, Wang J, Chhatbar PY et al. Corticospinal tract lesion load: An imaging biomarker for stroke motor outcomes. Ann Neurol. 2015;78(6):860-70.",
+"pmid": "26289123",
+"doi": "10.1002/ana.24510",
+"type": "article",
+"etude": "LSM"
+},
+"forkel2022": {
+"citation": "Forkel SJ, Friedrich P, Thiebaut de Schotten M et al. White matter variability, cognition, and disorders: a systematic review. Brain Struct Funct. 2022;227(2):529-544.",
+"pmid": "34731328",
+"doi": "10.1007/s00429-021-02382-w",
+"type": "article",
+"etude": "revue systématique"
+},
+"frenkeltoledo2022": {
+"citation": "Frenkel-Toledo S, Levin MF, Berman S et al. Shared and distinct voxel-based lesion-symptom mappings for spasticity and impaired movement in the hemiparetic upper limb. Sci Rep. 2022;12(1):10169.",
+"pmid": "35715476",
+"doi": "10.1038/s41598-022-14359-8",
+"type": "article",
+"etude": "LSM"
+},
+"fridriksson2010": {
+"citation": "Fridriksson J, Kjartansson O, Morgan PS et al. Impaired speech repetition and left parietal lobe damage. J Neurosci. 2010;30(33):11057-61.",
+"pmid": "20720112",
+"doi": "10.1523/JNEUROSCI.1120-10.2010",
+"type": "article",
+"etude": "LSM"
+},
+"gallet2022": {
+"citation": "Gallet C, Clavreul A, Bernard F et al. Frontal aslant tract in the non-dominant hemisphere: A systematic review of anatomy, functions, and surgical applications. Front Neuroanat. 2022;16:1025866.",
+"pmid": "36452261",
+"doi": "10.3389/fnana.2022.1025866",
+"type": "article",
+"etude": "revue systématique"
+},
+"halai2017": {
+"citation": "Halai AD, Woollams AM, Lambon Ralph MA. Using principal component analysis to capture individual differences within a unified neuropsychological model of chronic post-stroke aphasia: Revealing the unique neural correlates of speech fluency, phonology and semantics. Cortex. 2017;86:275-289.",
+"pmid": "27216359",
+"doi": "10.1016/j.cortex.2016.04.016",
+"type": "article",
+"etude": "LSM"
+},
+"haldin2026": {
+"citation": "Haldin C, Lœvenbruck H, Piscicelli C et al. Structural correlates of aphasia severity, cognitive impairment, and outcome after stroke. Neuroimage Clin. 2026;49:103954.",
+"pmid": "41604945",
+"doi": "10.1016/j.nicl.2026.103954",
+"type": "article",
+"etude": "LSM"
+},
+"han2013": {
+"citation": "Han Z, Ma Y, Gong G et al. White matter structural connectivity underlying semantic processing: evidence from brain damaged patients. Brain. 2013;136(Pt 10):2952-65.",
+"pmid": "23975453",
+"doi": "10.1093/brain/awt205",
+"type": "article",
+"etude": "LSM"
+},
+"hassa2023": {
+"citation": "Hassa T, Zbytniewska-Mégret M, Salzmann C et al. The locations of stroke lesions next to the posterior internal capsule may predict the recovery of the related proprioceptive deficits. Front Neurosci. 2023;17:1248975.",
+"pmid": "37854290",
+"doi": "10.3389/fnins.2023.1248975",
+"type": "article",
+"etude": "LSM"
+},
+"hayward2017": {
+"citation": "Hayward KS, Schmidt J, Lohse KR et al. Are we armed with the right data? Pooled individual data review of biomarkers in people with severe upper limb impairment after stroke. Neuroimage Clin. 2017;13:310-319.",
+"pmid": "28053857",
+"doi": "10.1016/j.nicl.2016.09.015",
+"type": "article",
+"etude": "revue systématique"
+},
+"hilal2021": {
+"citation": "Hilal S, Biesbroek JM, Vrooman H et al. The Impact of Strategic White Matter Hyperintensity Lesion Location on Language. Am J Geriatr Psychiatry. 2021;29(2):156-165.",
+"pmid": "32651052",
+"doi": "10.1016/j.jagp.2020.06.009",
+"type": "article",
+"etude": "cohorte"
+},
+"hillis2018": {
+"citation": "Hillis AE, Beh YY, Sebastian R et al. Predicting recovery in acute poststroke aphasia. Ann Neurol. 2018;83(3):612-622.",
+"pmid": "29451321",
+"doi": "10.1002/ana.25184",
+"type": "article",
+"etude": "LSM"
+},
+"hiraga2007": {
+"citation": "Hiraga A, Uzawa A, Kamitsukasa I. Diffusion weighted imaging in ataxic hemiparesis. J Neurol Neurosurg Psychiatry. 2007;78(11):1260-2.",
+"pmid": "17550988",
+"doi": "10.1136/jnnp.2007.121616",
+"type": "article",
+"etude": "cohorte"
+},
+"honeyman2026": {
+"citation": "Honeyman SI, Akhbari M, Voets NL et al. Speech mapping in awake high-grade glioma resection: subcortical tract proximity as a predictor of language outcomes. J Neurosurg. 2026;145(1):179-189.",
+"pmid": "41825076",
+"doi": "10.3171/2025.10.JNS251541",
+"type": "article",
+"etude": "cohorte"
+},
+"hope2016": {
+"citation": "Hope TMH, Seghier ML, Prejawa S et al. Distinguishing the effect of lesion load from tract disconnection in the arcuate and uncinate fasciculi. Neuroimage. 2016;125:1169-1173.",
+"pmid": "26388553",
+"doi": "10.1016/j.neuroimage.2015.09.025",
+"type": "article",
+"etude": "LSM"
+},
+"huang2015": {
+"citation": "Huang X, Du X, Song H et al. Cognitive impairments associated with corpus callosum infarction: a ten cases study. Int J Clin Exp Med. 2015;8(11):21991-8.",
+"pmid": "26885171",
+"doi": "",
+"type": "article",
+"etude": "cas-témoins"
+},
+"imura2021": {
+"citation": "Imura T, Mitsutake T, Iwamoto Y et al. A systematic review of the usefulness of magnetic resonance imaging in predicting the gait ability of stroke patients. Sci Rep. 2021;11(1):14338.",
+"pmid": "34253774",
+"doi": "10.1038/s41598-021-93717-4",
+"type": "article",
+"etude": "revue systématique"
+},
+"ivanova2024": {
+"citation": "Ivanova NI, Kyuchukova DM, Tsalta-Mladenov ME et al. Prosopagnosia Due to Metastatic Brain Tumor: A Case-Based Review. Cureus. 2024;16(3):e55349.",
+"pmid": "38559526",
+"doi": "10.7759/cureus.55349",
+"type": "article",
+"etude": "cas"
+},
+"jackson2025": {
+"citation": "Jackson MS, Uchida Y, Sheppard SM et al. Elucidating White Matter Contributions to the Cognitive Architecture of Affective Prosody Recognition: Evidence from Right Hemisphere Stroke. Brain Sci. 2025;15(7).",
+"pmid": "40722359",
+"doi": "10.3390/brainsci15070769",
+"type": "article",
+"etude": "LSM"
+},
+"jang2020": {
+"citation": "Jang SH, Lee HD. Relationship between ataxia and inferior cerebellar peduncle injury in patients with cerebral infarct. Medicine (Baltimore). 2020;99(9):e19344.",
+"pmid": "32118770",
+"doi": "10.1097/MD.0000000000019344",
+"type": "article",
+"etude": "cas-témoins"
+},
+"jin2017": {
+"citation": "Jin JF, Guo ZT, Zhang YP et al. Prediction of motor recovery after ischemic stroke using diffusion tensor imaging: A meta-analysis. World J Emerg Med. 2017;8(2):99-105.",
+"pmid": "28458752",
+"doi": "10.5847/wjem.j.1920-8642.2017.02.003",
+"type": "article",
+"etude": "méta-analyse"
+},
+"joutsa2019": {
+"citation": "Joutsa J, Shih LC, Fox MD. Mapping holmes tremor circuit using the human brain connectome. Ann Neurol. 2019;86(6):812-820.",
+"pmid": "31614012",
+"doi": "10.1002/ana.25618",
+"type": "article",
+"etude": "cas"
+},
+"kaeja2026": {
+"citation": "Kaeja M, Gajiyeva L, Iturria-Medina Y et al. Patterns of Structural Disconnection Driving Proprioceptive Deficits in Chronic Stroke. Stroke. 2026;57(3):732-744.",
+"pmid": "41392885",
+"doi": "10.1161/STROKEAHA.125.052266",
+"type": "article",
+"etude": "LSM"
+},
+"karnath2011": {
+"citation": "Karnath HO, Rennig J, Johannsen L et al. The anatomy underlying acute versus chronic spatial neglect: a longitudinal study. Brain. 2011;134(Pt 3):903-12.",
+"pmid": "21156661",
+"doi": "10.1093/brain/awq355",
+"type": "article",
+"etude": "LSM"
+},
+"kataoka2011": {
+"citation": "Kataoka H, Izumi T, Kinoshita S et al. Infarction limited to both middle cerebellar peduncles. J Neuroimaging. 2011;21(2):e171-2.",
+"pmid": "20572906",
+"doi": "10.1111/j.1552-6569.2010.00503.x",
+"type": "article",
+"etude": "cas"
+},
+"kaufmann2023": {
+"citation": "Kaufmann BC, Cazzoli D, Pastore-Wapp M et al. Joint impact on attention, alertness and inhibition of lesions at a frontal white matter crossroad. Brain. 2023;146(4):1467-1482.",
+"pmid": "36200399",
+"doi": "10.1093/brain/awac359",
+"type": "article",
+"etude": "LSM"
+},
+"kazui1990": {
+"citation": "Kazui S, Naritomi H, Sawada T et al. Subcortical auditory agnosia. Brain Lang. 1990;38(4):476-87.",
+"pmid": "2375977",
+"doi": "10.1016/0093-934x(90)90132-z",
+"type": "article",
+"etude": "cas"
+},
+"khalilian2024": {
+"citation": "Khalilian M, Roussel M, Godefroy O et al. Predicting functional impairments with lesion-derived disconnectome mapping: Validation in stroke patients with motor deficits. Eur J Neurosci. 2024;59(11):3074-3092.",
+"pmid": "38578844",
+"doi": "10.1111/ejn.16334",
+"type": "article",
+"etude": "LSM"
+},
+"kim1995": {
+"citation": "Kim JS, Lee JH, Im JH et al. Syndromes of pontine base infarction. A clinical-radiological correlation study. Stroke. 1995;26(6):950-5.",
+"pmid": "7762044",
+"doi": "10.1161/01.str.26.6.950",
+"type": "article",
+"etude": "cas"
+},
+"kim1997": {
+"citation": "Kim JS, Bae YH. Pure or predominant sensory stroke due to brain stem lesion. Stroke. 1997;28(9):1761-4.",
+"pmid": "9303022",
+"doi": "10.1161/01.str.28.9.1761",
+"type": "article",
+"etude": "cas"
+},
+"kim1999": {
+"citation": "Kim JS, Choi-Kwon S. Sensory sequelae of medullary infarction: differences between lateral and medial medullary syndrome. Stroke. 1999;30(12):2697-703.",
+"pmid": "10583000",
+"doi": "10.1161/01.str.30.12.2697",
+"type": "article",
+"etude": "cohorte"
+},
+"kim2022": {
+"citation": "Kim Y, Im S, Oh J et al. Detection of post-stroke visual field loss by quantification of the retrogeniculate visual pathway. J Neurol Sci. 2022;439:120297.",
+"pmid": "35640329",
+"doi": "10.1016/j.jns.2022.120297",
+"type": "article",
+"etude": "cohorte"
+},
+"ko2021": {
+"citation": "Ko N, Lee HH, Kim K et al. Role of Cortico-ponto-cerebellar Tract from Supplementary Motor Area in Ataxic Hemiparesis of Supratentorial Stroke Patients. Brain Neurorehabil. 2021;14(3):e22.",
+"pmid": "36741219",
+"doi": "10.12786/bn.2021.14.e22",
+"type": "article",
+"etude": "cohorte"
+},
+"kolmos2025": {
+"citation": "Kolmos M, Munoz-Novoa M, Sunnerhagen K et al. Upper-extremity motor recovery after stroke: A systematic review and meta-analysis of usual care in trials and observational studies. J Neurol Sci. 2025;468:123341.",
+"pmid": "39693949",
+"doi": "10.1016/j.jns.2024.123341",
+"type": "article",
+"etude": "méta-analyse"
+},
+"kummerer2013": {
+"citation": "Kümmerer D, Hartwigsen G, Kellmeyer P et al. Damage to ventral and dorsal language pathways in acute aphasia. Brain. 2013;136(Pt 2):619-29.",
+"pmid": "23378217",
+"doi": "10.1093/brain/aws354",
+"type": "article",
+"etude": "LSM"
+},
+"kumral2022": {
+"citation": "Kumral E, Çetin FE, Özdemir HN et al. Exploring Cognitive Impairment in Patients With Bilateral Capsular Genu Lesions. J Neuropsychiatry Clin Neurosci. 2022;34(3):261-267.",
+"pmid": "35040661",
+"doi": "10.1176/appi.neuropsych.21030086",
+"type": "article",
+"etude": "cas"
+},
+"kusch2018": {
+"citation": "Kusch M, Schmidt CC, Göden L et al. Recovery from apraxic deficits and its neural correlate. Restor Neurol Neurosci. 2018;36(6):669-678.",
+"pmid": "30282379",
+"doi": "10.3233/RNN-180815",
+"type": "article",
+"etude": "LSM"
+},
+"lacorte2021": {
+"citation": "La Corte E, Eldahaby D, Greco E et al. The Frontal Aslant Tract: A Systematic Review for Neurosurgical Applications. Front Neurol. 2021;12:641586.",
+"pmid": "33732210",
+"doi": "10.3389/fneur.2021.641586",
+"type": "article",
+"etude": "revue systématique"
+},
+"landers2022": {
+"citation": "Landers MJF, Sitskoorn MM, Rutten GM et al. A systematic review of the use of subcortical intraoperative electrical stimulation mapping for monitoring of executive deficits and neglect: what is the evidence so far?. Acta Neurochir (Wien). 2022;164(1):177-191.",
+"pmid": "34674026",
+"doi": "10.1007/s00701-021-05012-w",
+"type": "article",
+"etude": "revue systématique"
+},
+"lee2001": {
+"citation": "Lee SH, Kim DE, Song EC et al. Sensory dermatomal representation in the medial lemniscus. Arch Neurol. 2001;58(4):649-51.",
+"pmid": "11295997",
+"doi": "10.1001/archneur.58.4.649",
+"type": "article",
+"etude": "cas"
+},
+"lee2015": {
+"citation": "Lee SU, Park SH, Park JJ et al. Dorsal Medullary Infarction: Distinct Syndrome of Isolated Central Vestibulopathy. Stroke. 2015;46(11):3081-7.",
+"pmid": "26463694",
+"doi": "10.1161/STROKEAHA.115.010972",
+"type": "article",
+"etude": "cas"
+},
+"li2015cc": {
+"citation": "Li S, Sun X, Bai YM et al. Infarction of the corpus callosum: a retrospective clinical investigation. PLoS One. 2015;10(3):e0120409.",
+"pmid": "25785450",
+"doi": "10.1371/journal.pone.0120409",
+"type": "article",
+"etude": "cohorte"
+},
+"li2017": {
+"citation": "Li M, Zhang Y, Song L et al. Structural connectivity subserving verbal fluency revealed by lesion-behavior mapping in stroke patients. Neuropsychologia. 2017;101:85-96.",
+"pmid": "28495601",
+"doi": "10.1016/j.neuropsychologia.2017.05.008",
+"type": "article",
+"etude": "LSM"
+},
+"linortner2020": {
+"citation": "Linortner P, McDaniel C, Shahid M et al. White Matter Hyperintensities Related to Parkinson's Disease Executive Function. Mov Disord Clin Pract. 2020;7(6):629-638.",
+"pmid": "32775508",
+"doi": "10.1002/mdc3.12956",
+"type": "article",
+"etude": "LSM"
+},
+"lo2010": {
+"citation": "Lo R, Gitelman D, Levy R et al. Identification of critical areas for motor function recovery in chronic stroke subjects using voxel-based lesion symptom mapping. Neuroimage. 2010;49(1):9-18.",
+"pmid": "19716427",
+"doi": "10.1016/j.neuroimage.2009.08.044",
+"type": "article",
+"etude": "LSM"
+},
+"loureiro2025": {
+"citation": "Loureiro-Chaves R, Embrechts E, van Hinsberg A et al. Association between white matter integrity and lower limb motor impairment after stroke: A systematic review: White matter integrity and lower limb motor impairment after stroke. Braz J Phys Ther. 2025;29(1):101153.",
+"pmid": "39631242",
+"doi": "10.1016/j.bjpt.2024.101153",
+"type": "article",
+"etude": "revue systématique"
+},
+"machner2018": {
+"citation": "Machner B, Könemund I, von der Gablentz J et al. The ipsilesional attention bias in right-hemisphere stroke patients as revealed by a realistic visual search task: Neuroanatomical correlates and functional relevance. Neuropsychology. 2018;32(7):850-865.",
+"pmid": "30321035",
+"doi": "10.1037/neu0000493",
+"type": "article",
+"etude": "LSM"
+},
+"marchina2011": {
+"citation": "Marchina S, Zhu LL, Norton A et al. Impairment of speech production predicted by lesion load of the left arcuate fasciculus. Stroke. 2011;42(8):2251-6.",
+"pmid": "21719773",
+"doi": "10.1161/STROKEAHA.110.606103",
+"type": "article",
+"etude": "LSM"
+},
+"marino2024": {
+"citation": "Marino S, Menna G, Bilgin L et al. \"False friends\" in Language Subcortical Mapping: A Systematic Literature Review. World Neurosurg. 2024;190:350-361.e20.",
+"pmid": "38968990",
+"doi": "10.1016/j.wneu.2024.06.156",
+"type": "article",
+"etude": "revue systématique"
+},
+"martins2024": {
+"citation": "Martins B, Baba MY, Dimateo EM et al. Investigating Dyslexia through Diffusion Tensor Imaging across Ages: A Systematic Review. Brain Sci. 2024;14(4).",
+"pmid": "38672001",
+"doi": "10.3390/brainsci14040349",
+"type": "article",
+"etude": "revue systématique"
+},
+"marx2008": {
+"citation": "Marx JJ, Iannetti GD, Thömke F et al. Topodiagnostic implications of hemiataxia: an MRI-based brainstem mapping analysis. Neuroimage. 2008;39(4):1625-32.",
+"pmid": "18083566",
+"doi": "10.1016/j.neuroimage.2007.10.006",
+"type": "article",
+"etude": "LSM"
+},
+"matejko2015": {
+"citation": "Matejko AA, Ansari D. Drawing connections between white matter and numerical and mathematical cognition: a literature review. Neurosci Biobehav Rev. 2015;48:35-52.",
+"pmid": "25446952",
+"doi": "10.1016/j.neubiorev.2014.11.006",
+"type": "article",
+"etude": "revue systématique"
+},
+"mazzacane2024": {
+"citation": "Mazzacane F, Ferrari F, Malvaso A et al. Acute amnestic syndrome in fornix lesions: a systematic review of reported cases with a focus on differential diagnosis. Front Neurol. 2024;15:1338291.",
+"pmid": "38333604",
+"doi": "10.3389/fneur.2024.1338291",
+"type": "article",
+"etude": "revue systématique"
+},
+"mehta2016": {
+"citation": "Mehta S, Inoue K, Rudrauf D et al. Segregation of anterior temporal regions critical for retrieving names of unique and non-unique entities reflects underlying long-range connectivity. Cortex. 2016;75:1-19.",
+"pmid": "26707082",
+"doi": "10.1016/j.cortex.2015.10.020",
+"type": "article",
+"etude": "LSM"
+},
+"mei2026": {
+"citation": "Mei Y, Tang H, Yuan Y et al. Neural structures associated with auditory short-term memory and sentence repetition following chronic left hemisphere stroke. Front Neurosci. 2026;20:1867156.",
+"pmid": "42694399",
+"doi": "10.3389/fnins.2026.1867156",
+"type": "article",
+"etude": "LSM"
+},
+"mendelson2025": {
+"citation": "Mendelson B, Melott JC, Gelman K et al. Enhancing precision in MRgFUS for tremor treatment: a systematic review of tractography-based VIM targeting approaches. Neurosurg Rev. 2025;48(1):479.",
+"pmid": "40464831",
+"doi": "10.1007/s10143-025-03627-6",
+"type": "article",
+"etude": "revue systématique"
+},
+"meyer2016": {
+"citation": "Meyer S, Kessner SS, Cheng B et al. Voxel-based lesion-symptom mapping of stroke lesions underlying somatosensory deficits. Neuroimage Clin. 2016;10:257-66.",
+"pmid": "26900565",
+"doi": "10.1016/j.nicl.2015.12.005",
+"type": "article",
+"etude": "LSM"
+},
+"michel1989": {
+"citation": "Michel F, Poncet M, Signoret JL. Are the lesions responsible for prosopagnosia always bilateral?. Rev Neurol (Paris). 1989;145(11):764-70.",
+"pmid": "2512604",
+"doi": "",
+"type": "article",
+"etude": "cas"
+},
+"mirman2015": {
+"citation": "Mirman D, Zhang Y, Wang Z et al. The ins and outs of meaning: Behavioral and neuroanatomical dissociation of semantically-driven word retrieval and multimodal semantic recognition in aphasia. Neuropsychologia. 2015;76:208-19.",
+"pmid": "25681739",
+"doi": "10.1016/j.neuropsychologia.2015.02.014",
+"type": "article",
+"etude": "LSM"
+},
+"mirmosayyeb2025": {
+"citation": "Mirmosayyeb O, Yazdan Panah M, Vaheb S et al. Association between diffusion tensor imaging measurements and cognitive performances in people with multiple sclerosis: A systematic review and meta-analysis. Mult Scler Relat Disord. 2025;94:106261.",
+"pmid": "39798200",
+"doi": "10.1016/j.msard.2025.106261",
+"type": "article",
+"etude": "méta-analyse"
+},
+"molenberghs2012": {
+"citation": "Molenberghs P, Sale MV, Mattingley JB. Is there a critical lesion site for unilateral spatial neglect? A meta-analysis using activation likelihood estimation. Front Hum Neurosci. 2012;6:78.",
+"pmid": "22514528",
+"doi": "10.3389/fnhum.2012.00078",
+"type": "article",
+"etude": "méta-analyse"
+},
+"moore2023": {
+"citation": "Moore MJ, Milosevich E, Mattingley JB et al. The neuroanatomy of visuospatial neglect: A systematic review and analysis of lesion-mapping methodology. Neuropsychologia. 2023;180:108470.",
+"pmid": "36621594",
+"doi": "10.1016/j.neuropsychologia.2023.108470",
+"type": "article",
+"etude": "revue systématique"
+},
+"moreau2018": {
+"citation": "Moreau D, Stonyer JE, McKay NS et al. No evidence for systematic white matter correlates of dyslexia: An Activation Likelihood Estimation meta-analysis. Brain Res. 2018;1683:36-47.",
+"pmid": "29456133",
+"doi": "10.1016/j.brainres.2018.01.014",
+"type": "article",
+"etude": "méta-analyse"
+},
+"morihara2021": {
+"citation": "Morihara K, Kakinuma K, Kobayashi E et al. Improvement in callosal disconnection syndrome with recovery of callosal connectivity. Neurocase. 2021;27(3):323-331.",
+"pmid": "34365896",
+"doi": "10.1080/13554794.2021.1959935",
+"type": "article",
+"etude": "cas"
+},
+"moulin1995": {
+"citation": "Moulin T, Bogousslavsky J, Chopard JL et al. Vascular ataxic hemiparesis: a re-evaluation. J Neurol Neurosurg Psychiatry. 1995;58(4):422-7.",
+"pmid": "7738547",
+"doi": "10.1136/jnnp.58.4.422",
+"type": "article",
+"etude": "cohorte"
+},
+"na2022": {
+"citation": "Na Y, Jung J, Tench CR et al. Language systems from lesion-symptom mapping in aphasia: A meta-analysis of voxel-based lesion mapping studies. Neuroimage Clin. 2022;35:103038.",
+"pmid": "35569227",
+"doi": "10.1016/j.nicl.2022.103038",
+"type": "article",
+"etude": "méta-analyse"
+},
+"nakajima2021": {
+"citation": "Nakajima R, Kinoshita M, Okita H et al. Disconnection of posterior part of the frontal aslant tract causes acute phase motor functional deficit. Brain Cogn. 2021;151:105752.",
+"pmid": "33993006",
+"doi": "10.1016/j.bandc.2021.105752",
+"type": "article",
+"etude": "cohorte"
+},
+"narimani2026": {
+"citation": "Narimani M, Kiani I, Ghorani H et al. Tractography-Based Predictors of Poststroke Aphasia: A Systematic Review. AJNR Am J Neuroradiol. 2026;47(12):2959-2965.",
+"pmid": "42034570",
+"doi": "10.3174/ajnr.A9333",
+"type": "article",
+"etude": "revue systématique"
+},
+"obdeijn2025": {
+"citation": "Obdeijn IV, van Baarsen KM, Avula S et al. Neuroimaging of postoperative pediatric cerebellar mutism syndrome: a systematic review. Neurooncol Adv. 2025;7(1):vdae212.",
+"pmid": "39777259",
+"doi": "10.1093/noajnl/vdae212",
+"type": "article",
+"etude": "revue systématique"
+},
+"olafson2024": {
+"citation": "Olafson ER, Sperber C, Jamison KW et al. Data-driven biomarkers better associate with stroke motor outcomes than theory-based biomarkers. Brain Commun. 2024;6(4):fcae254.",
+"pmid": "39171205",
+"doi": "10.1093/braincomms/fcae254",
+"type": "article",
+"etude": "LSM"
+},
+"oneal2021": {
+"citation": "O'Neal CM, Ahsan SA, Dadario NB et al. A connectivity model of the anatomic substrates underlying ideomotor apraxia: A meta-analysis of functional neuroimaging studies. Clin Neurol Neurosurg. 2021;207:106765.",
+"pmid": "34237682",
+"doi": "10.1016/j.clineuro.2021.106765",
+"type": "article",
+"etude": "méta-analyse"
+},
+"papagno2011": {
+"citation": "Papagno C, Miracapillo C, Casarotti A et al. What is the role of the uncinate fasciculus? Surgical removal and proper name retrieval. Brain. 2011;134(Pt 2):405-14.",
+"pmid": "20959310",
+"doi": "10.1093/brain/awq283",
+"type": "article",
+"etude": "cohorte"
+},
+"pettersson2022": {
+"citation": "Pettersson SD, Kitlinski M, Miękisiak G et al. Risk factors for postoperative cerebellar mutism syndrome in pediatric patients: a systematic review and meta-analysis. J Neurosurg Pediatr. 2022;29(4):467-475.",
+"pmid": "34972081",
+"doi": "10.3171/2021.11.PEDS21445",
+"type": "article",
+"etude": "méta-analyse"
+},
+"philippi2009": {
+"citation": "Philippi CL, Mehta S, Grabowski T et al. Damage to association fiber tracts impairs recognition of the facial expression of emotion. J Neurosci. 2009;29(48):15089-99.",
+"pmid": "19955360",
+"doi": "10.1523/JNEUROSCI.0796-09.2009",
+"type": "article",
+"etude": "LSM"
+},
+"picelli2017": {
+"citation": "Picelli A, Zuccher P, Tomelleri G et al. Prognostic Importance of Lesion Location on Functional Outcome in Patients with Cerebellar Ischemic Stroke: a Prospective Pilot Study. Cerebellum. 2017;16(1):257-261.",
+"pmid": "26758032",
+"doi": "10.1007/s12311-015-0757-6",
+"type": "article",
+"etude": "LSM"
+},
+"pinar2025": {
+"citation": "Pınar Y, Bayat N, Yüksel B et al. Reading and White Matter Development: A Systematic Review of Neuroplastic Changes in Literacy. Children (Basel). 2025;12(6).",
+"pmid": "40564668",
+"doi": "10.3390/children12060710",
+"type": "article",
+"etude": "revue systématique"
+},
+"pizzamiglio2019": {
+"citation": "Pizzamiglio G, Zhang Z, Kolasinski J et al. A Role for the Action Observation Network in Apraxia After Stroke. Front Hum Neurosci. 2019;13:422.",
+"pmid": "31920586",
+"doi": "10.3389/fnhum.2019.00422",
+"type": "article",
+"etude": "LSM"
+},
+"quint1992": {
+"citation": "Quint DJ, Gilmore JL. Alexia without agraphia. Neuroradiology. 1992;34(3):210-4.",
+"pmid": "1630612",
+"doi": "10.1007/BF00596338",
+"type": "article",
+"etude": "cas"
+},
+"raina2016": {
+"citation": "Raina GB, Cersosimo MG, Folgar SS et al. Holmes tremor: Clinical description, lesion localization, and treatment in a series of 29 cases. Neurology. 2016;86(10):931-8.",
+"pmid": "26865524",
+"doi": "10.1212/WNL.0000000000002440",
+"type": "article",
+"etude": "cas"
+},
+"rangwala2024": {
+"citation": "Rangwala BS, Rangwala HS, Shafique MA et al. An examination of seizure-free outcome and visual field deficits: Anterior temporal lobectomy versus selective amygdalohippocampectomy for temporal lobe epilepsy-a systematic review and meta-analysis for comprehensive understanding. Acta Neurochir (Wien). 2024;166(1):487.",
+"pmid": "39607527",
+"doi": "10.1007/s00701-024-06383-6",
+"type": "article",
+"etude": "méta-analyse"
+},
+"rogalsky2015": {
+"citation": "Rogalsky C, Poppa T, Chen KH et al. Speech repetition as a window on the neurobiology of auditory-motor integration for speech: A voxel-based lesion symptom mapping study. Neuropsychologia. 2015;71:18-27.",
+"pmid": "25777496",
+"doi": "10.1016/j.neuropsychologia.2015.03.012",
+"type": "article",
+"etude": "LSM"
+},
+"roquer1998": {
+"citation": "Roquer J, Lorenzo JL, Pou A. The anterior inferior cerebellar artery infarcts: a clinical-magnetic resonance imaging study. Acta Neurol Scand. 1998;97(4):225-30.",
+"pmid": "9576636",
+"doi": "10.1111/j.1600-0404.1998.tb00642.x",
+"type": "article",
+"etude": "cas"
+},
+"rose2027": {
+"citation": "Rose N, Sobottka JB, Oelschlägel M et al. A novel anatomo-functional aphasia screening (D-AFAS) for patients with left-hemispheric brain lesions. Brain Lang. 2027;284:105864.",
+"pmid": "43097954",
+"doi": "10.1016/j.bandl.2026.105864",
+"type": "article",
+"etude": "LSM"
+},
+"rounis2021": {
+"citation": "Rounis E, Halai A, Pizzamiglio G et al. Characterising factors underlying praxis deficits in chronic left hemisphere stroke patients. Cortex. 2021;142:154-168.",
+"pmid": "34271260",
+"doi": "10.1016/j.cortex.2021.04.019",
+"type": "article",
+"etude": "LSM"
+},
+"safa2026": {
+"citation": "Safa A, Sabsevitz D, Mulone MF et al. Subcortical Stimulation for Functional Brain Mapping: A Systematic Review. J Clin Neurophysiol. 2026;43(7):561-568.",
+"pmid": "41740006",
+"doi": "10.1097/WNP.0000000000001246",
+"type": "article",
+"etude": "revue systématique"
+},
+"schmahmann2004": {
+"citation": "Schmahmann JD, Ko R, MacMore J. The human basis pontis: motor syndromes and topographic organization. Brain. 2004;127(Pt 6):1269-91.",
+"pmid": "15128614",
+"doi": "10.1093/brain/awh138",
+"type": "article",
+"etude": "cas"
+},
+"schwarz2025": {
+"citation": "Schwarz A, Holl CK, Brinkman L et al. Disconnection syndromes and injury to neural systems after ischemic stroke. Front Stroke. 2025;4:1643570.",
+"pmid": "41660493",
+"doi": "10.3389/fstro.2025.1643570",
+"type": "article",
+"etude": "LSM"
+},
+"shapiro2024": {
+"citation": "Shapiro JN, Sharma A, Trobe JD et al. Brain MRI Lesions in Alexia Without Agraphia: A Case-Control Study. J Neuroophthalmol. 2024;45(3):316-320.",
+"pmid": "39582117",
+"doi": "10.1097/WNO.0000000000002263",
+"type": "article",
+"etude": "cas-témoins"
+},
+"sheetal2019": {
+"citation": "Sheetal S, Mathew R, Byju P. Alexia without Agraphia-report of Five Cases and Review of Literature. J Assoc Physicians India. 2019;67(7):78-80.",
+"pmid": "31559778",
+"doi": "",
+"type": "article",
+"etude": "cas"
+},
+"smits2026": {
+"citation": "Smits AR, Lugtmeijer S, Hartung SL et al. Mapping peripheral misreaching in a large cohort of stroke patients. Cortex. 2026;203:318-335.",
+"pmid": "42632809",
+"doi": "10.1016/j.cortex.2026.06.030",
+"type": "article",
+"etude": "LSM"
+},
+"sugishita1986": {
+"citation": "Sugishita M, Yoshioka M, Kawamura M. Recovery from hemialexia. Brain Lang. 1986;29(1):106-18.",
+"pmid": "3756453",
+"doi": "10.1016/0093-934x(86)90036-2",
+"type": "article",
+"etude": "cas"
+},
+"suh2012": {
+"citation": "Suh H, Shin YI, Kim SY et al. A case of generalized auditory agnosia with unilateral subcortical brain lesion. Ann Rehabil Med. 2012;36(6):866-70.",
+"pmid": "23342322",
+"doi": "10.5535/arm.2012.36.6.866",
+"type": "article",
+"etude": "cas"
+},
+"tabibian2025": {
+"citation": "Tabibian F, Hoseini E, Motahharynia A et al. Corpus callosum indices are correlated with disability and cognitive performance in patients with multiple sclerosis: A systematic review and meta-analysis. Mult Scler Relat Disord. 2025;100:106522.",
+"pmid": "40570684",
+"doi": "10.1016/j.msard.2025.106522",
+"type": "article",
+"etude": "méta-analyse"
+},
+"tatemichi1992": {
+"citation": "Tatemichi TK, Desmond DW, Prohovnik I et al. Confusion and memory loss from capsular genu infarction: a thalamocortical disconnection syndrome?. Neurology. 1992;42(10):1966-79.",
+"pmid": "1407580",
+"doi": "10.1212/wnl.42.10.1966",
+"type": "article",
+"etude": "cas"
+},
+"urban1999": {
+"citation": "Urban PP, Wicht S, Hopf HC et al. Isolated dysarthria due to extracerebellar lacunar stroke: a central monoparesis of the tongue. J Neurol Neurosurg Psychiatry. 1999;66(4):495-501.",
+"pmid": "10201423",
+"doi": "10.1136/jnnp.66.4.495",
+"type": "article",
+"etude": "cas"
+},
+"urban2006": {
+"citation": "Urban PP, Rolke R, Wicht S et al. Left-hemispheric dominance for articulation: a prospective study on acute ischaemic dysarthria at different localizations. Brain. 2006;129(Pt 3):767-77.",
+"pmid": "16418180",
+"doi": "10.1093/brain/awh708",
+"type": "article",
+"etude": "cohorte"
+},
+"valenstein1987": {
+"citation": "Valenstein E, Bowers D, Verfaellie M et al. Retrosplenial amnesia. Brain. 1987;110 ( Pt 6):1631-46.",
+"pmid": "3427404",
+"doi": "10.1093/brain/110.6.1631",
+"type": "article",
+"etude": "cas"
+},
+"vanbaarsen2009": {
+"citation": "van Baarsen KM, Porro GL, Wittebol-Post D. Epilepsy surgery provides new insights in retinotopic organization of optic radiations. A systematic review. Curr Opin Ophthalmol. 2009;20(6):490-4.",
+"pmid": "19687738",
+"doi": "10.1097/ICU.0b013e3283313c02",
+"type": "article",
+"etude": "revue systématique"
+},
+"vandermosten2012": {
+"citation": "Vandermosten M, Boets B, Wouters J et al. A qualitative and quantitative review of diffusion tensor imaging studies in reading and dyslexia. Neurosci Biobehav Rev. 2012;36(6):1532-52.",
+"pmid": "22516793",
+"doi": "10.1016/j.neubiorev.2012.04.002",
+"type": "article",
+"etude": "méta-analyse"
+},
+"vanhinsberg2025": {
+"citation": "van Hinsberg A, Loureiro-Chaves R, Schröder J et al. Are standing balance and walking ability deficits poststroke related to the integrity of the corticospinal and non-corticospinal tracts? A meta-analysis. Brain Inj. 2025;39(3):163-178.",
+"pmid": "39576669",
+"doi": "10.1080/02699052.2024.2422382",
+"type": "article",
+"etude": "méta-analyse"
+},
+"verhulst2023": {
+"citation": "Verhulst MMLH, Glimmerveen AB, van Heugten CM et al. MRI factors associated with cognitive functioning after acute onset brain injury: Systematic review and meta-analysis. Neuroimage Clin. 2023;38:103415.",
+"pmid": "37119695",
+"doi": "10.1016/j.nicl.2023.103415",
+"type": "article",
+"etude": "méta-analyse"
+},
+"verstichel2000": {
+"citation": "Verstichel P, Meyrignac C. Left unilateral melokinetic apraxia and left dynamic apraxia following partial callosal infarction. Rev Neurol (Paris). 2000;156(3):274-7.",
+"pmid": "10740099",
+"doi": "",
+"type": "article",
+"etude": "cas"
+},
+"wakabayashi1999": {
+"citation": "Wakabayashi Y, Nakano T, Isono M et al. Cortical deafness due to bilateral temporal subcortical hemorrhages associated with moyamoya disease: report of a case. No Shinkei Geka. 1999;27(10):915-9.",
+"pmid": "10535080",
+"doi": "",
+"type": "article",
+"etude": "cas"
+},
+"waller2017": {
+"citation": "Waller R, Dotterer HL, Murray L et al. White-matter tract abnormalities and antisocial behavior: A systematic review of diffusion tensor imaging studies across development. Neuroimage Clin. 2017;14:201-215.",
+"pmid": "28180079",
+"doi": "10.1016/j.nicl.2017.01.014",
+"type": "article",
+"etude": "revue systématique"
+},
+"wang2025": {
+"citation": "Wang F, Ye K, Paerhati H et al. Imaging characteristics correlated with outcomes of cranial MRgFUS - a systematic review. Neuroimage. 2025;323:121571.",
+"pmid": "41207452",
+"doi": "10.1016/j.neuroimage.2025.121571",
+"type": "article",
+"etude": "revue systématique"
+},
+"watson2015": {
+"citation": "Watson CE, Buxbaum LJ. A distributed network critical for selecting among tool-directed actions. Cortex. 2015;65:65-82.",
+"pmid": "25681649",
+"doi": "10.1016/j.cortex.2015.01.007",
+"type": "article",
+"etude": "LSM"
+},
+"welton2015": {
+"citation": "Welton T, Kent D, Constantinescu CS et al. Functionally relevant white matter degradation in multiple sclerosis: a tract-based spatial meta-analysis. Radiology. 2015;275(1):89-96.",
+"pmid": "25426773",
+"doi": "10.1148/radiol.14140925",
+"type": "article",
+"etude": "méta-analyse"
+},
+"wiesen2020": {
+"citation": "Wiesen D, Karnath HO, Sperber C. Disconnection somewhere down the line: Multivariate lesion-symptom mapping of the line bisection error. Cortex. 2020;133:120-132.",
+"pmid": "33120190",
+"doi": "10.1016/j.cortex.2020.09.012",
+"type": "article",
+"etude": "LSM"
+},
+"willis2025": {
+"citation": "Willis HE, Hameed J, Starling L et al. Voxel-Based Lesion-Symptom Mapping Localizes Residual Visual Function in Hemianopia. J Neurosci. 2025;45(9).",
+"pmid": "39779374",
+"doi": "10.1523/JNEUROSCI.1263-24.2024",
+"type": "article",
+"etude": "LSM"
+},
+"wolf2019": {
+"citation": "Wolf ME, Rausch HW, Eisele P et al. Acute Corticonuclear Tract Ischemic Stroke with Isolated Central Facial Palsy. J Stroke Cerebrovasc Dis. 2019;28(2):495-498.",
+"pmid": "30446207",
+"doi": "10.1016/j.jstrokecerebrovasdis.2018.10.030",
+"type": "article",
+"etude": "cas"
+},
+"xie2022": {
+"citation": "Xie Y, Xie L, Kang F et al. Association between white matter alterations and domain-specific cognitive impairment in cerebral small vessel disease: A meta-analysis of diffusion tensor imaging. Front Aging Neurosci. 2022;14:1019088.",
+"pmid": "36483114",
+"doi": "10.3389/fnagi.2022.1019088",
+"type": "article",
+"etude": "méta-analyse"
+},
+"xu2020": {
+"citation": "Xu K, Wang X, Guan Y et al. Comparisons of the seizure-free outcome and visual field deficits between anterior temporal lobectomy and selective amygdalohippocampectomy: A systematic review and meta-analysis. Seizure. 2020;81:228-235.",
+"pmid": "32882478",
+"doi": "10.1016/j.seizure.2020.07.024",
+"type": "article",
+"etude": "méta-analyse"
+},
+"xu2022": {
+"citation": "Xu E, Nguyen L, Hu R et al. The uncinate fasciculus in individuals with and at risk for bipolar disorder: A meta-analysis. J Affect Disord. 2022;297:208-216.",
+"pmid": "34699854",
+"doi": "10.1016/j.jad.2021.10.045",
+"type": "article",
+"etude": "méta-analyse"
+},
+"xu2023": {
+"citation": "Xu EP, Nguyen L, Leibenluft E et al. A meta-analysis on the uncinate fasciculus in depression. Psychol Med. 2023;53(7):2721-2731.",
+"pmid": "37051913",
+"doi": "10.1017/S0033291723000107",
+"type": "article",
+"etude": "méta-analyse"
+},
+"ye2021": {
+"citation": "Ye VC, Mansouri A, Warsi NM et al. Atonic seizures in children: a meta-analysis comparing corpus callosotomy to vagus nerve stimulation. Childs Nerv Syst. 2021;37(1):259-267.",
+"pmid": "32529546",
+"doi": "10.1007/s00381-020-04698-0",
+"type": "article",
+"etude": "méta-analyse"
+},
+"yildiz2005": {
+"citation": "Yildiz N, Ertekin C, Ozdemirkiran T et al. Corticonuclear innervation to facial muscles in normal controls and in patients with central facial paresis. J Neurol. 2005;252(4):429-35.",
+"pmid": "15726262",
+"doi": "10.1007/s00415-005-0669-3",
+"type": "article",
+"etude": "cas-témoins"
+},
+"yim2013": {
+"citation": "Yim SH, Kim JH, Han ZA et al. Distribution of the corticobulbar tract in the internal capsule. J Neurol Sci. 2013;334(1-2):63-8.",
+"pmid": "24034408",
+"doi": "10.1016/j.jns.2013.07.015",
+"type": "article",
+"etude": "cohorte"
+},
+"zhang2006": {
+"citation": "Zhang X, Kedar S, Lynn MJ et al. Homonymous hemianopias: clinical-anatomic correlations in 904 cases. Neurology. 2006;66(6):906-10.",
+"pmid": "16567710",
+"doi": "10.1212/01.wnl.0000203913.12088.93",
+"type": "article",
+"etude": "cohorte"
+},
+"zhang2019cc": {
+"citation": "Zhang Z, Meng X, Liu W et al. Clinical Features, Etiology, and 6-Month Prognosis of Isolated Corpus Callosum Infarction. Biomed Res Int. 2019;2019:9458039.",
+"pmid": "31218228",
+"doi": "10.1155/2019/9458039",
+"type": "article",
+"etude": "cohorte"
+},
+"zhang2019tc": {
+"citation": "Zhang J, Tian L, Zhang L et al. Relationship between white matter integrity and post-traumatic cognitive deficits: a systematic review and meta-analysis. J Neurol Neurosurg Psychiatry. 2019;90(1):98-107.",
+"pmid": "30072375",
+"doi": "10.1136/jnnp-2017-317691",
+"type": "article",
+"etude": "méta-analyse"
+},
+"zhang2021": {
+"citation": "Zhang J, Zhong S, Zhou L et al. Correlations between Dual-Pathway White Matter Alterations and Language Impairment in Patients with Aphasia: A Systematic Review and Meta-analysis. Neuropsychol Rev. 2021;31(3):402-418.",
+"pmid": "33656701",
+"doi": "10.1007/s11065-021-09482-8",
+"type": "article",
+"etude": "méta-analyse"
+},
+"zhong2022": {
+"citation": "Zhong AJ, Baldo JV, Dronkers NF et al. The unique role of the frontal aslant tract in speech and language processing. Neuroimage Clin. 2022;34:103020.",
+"pmid": "35526498",
+"doi": "10.1016/j.nicl.2022.103020",
+"type": "article",
+"etude": "LSM"
+},
+"zhou2020": {
+"citation": "Zhou C, Fan H, Chen H et al. Evaluation of Clinical Features and Stroke Etiology in Patients with Bilateral Middle Cerebellar Peduncle Infarction. Eur Neurol. 2020;83(3):271-278.",
+"pmid": "32712611",
+"doi": "10.1159/000508835",
+"type": "article",
+"etude": "cas"
+},
+"zhu2010": {
+"citation": "Zhu LL, Lindenberg R, Alexander MP et al. Lesion load of the corticospinal tract predicts motor impairment in chronic stroke. Stroke. 2010;41(5):910-5.",
+"pmid": "20378864",
+"doi": "10.1161/STROKEAHA.109.577023",
+"type": "article",
+"etude": "LSM"
+},
+"zhu2019tcl": {
+"citation": "Zhu J, Ling J, Ding N. Association between Diffusion Tensor Imaging Findings and Cognitive Outcomes Following Mild Traumatic Brain Injury: A PRISMA-Compliant Meta-Analysis. ACS Chem Neurosci. 2019;10(12):4864-4869.",
+"pmid": "31746583",
+"doi": "10.1021/acschemneuro.9b00584",
+"type": "article",
+"etude": "méta-analyse"
+},
+"zhu2023": {
+"citation": "Zhu W, Deng S, Jiang H et al. Application of diffusion tensor imaging in the diagnosis of post-stroke aphasia: a meta-analysis and systematic review. Front Psychol. 2023;14:1140588.",
+"pmid": "37790217",
+"doi": "10.3389/fpsyg.2023.1140588",
+"type": "article",
+"etude": "méta-analyse"
+}
+}
+}

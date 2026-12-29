@@ -1,0 +1,600 @@
+{
+"volumes": {
+"t1": {
+"fichier": "t1.png",
+"octets": 1284109,
+"dim": [
+153,
+190,
+163
+],
+"colonnes": 15,
+"origine": [
+-76.0,
+-112.0,
+-76.0
+],
+"pas": 1.0
+},
+"dwi": {
+"fichier": "dwi.png",
+"octets": 1372934,
+"dim": [
+153,
+190,
+163
+],
+"colonnes": 15,
+"origine": [
+-76.0,
+-112.0,
+-76.0
+],
+"pas": 1.0
+},
+"territoires": {
+"fichier": "territoires.png",
+"octets": 111053,
+"dim": [
+153,
+190,
+163
+],
+"colonnes": 15,
+"origine": [
+-76.0,
+-112.0,
+-76.0
+],
+"pas": 1.0
+},
+"t1hd": {
+"fichier": "t1hd.png",
+"octets": 7391546,
+"dim": [
+297,
+371,
+313
+],
+"colonnes": 20,
+"origine": [
+-74.0,
+-110.0,
+-72.0
+],
+"pas": 0.5
+},
+"arteres": {
+"fichier": "arteres.png",
+"octets": 73207,
+"dim": [
+270,
+218,
+214
+],
+"colonnes": 14,
+"origine": [
+-65.5,
+-73.0,
+-72.0
+],
+"pas": 0.5
+},
+"regions": {
+"fichier": "regions.png",
+"octets": 230240,
+"dim": [
+153,
+190,
+163
+],
+"colonnes": 15,
+"origine": [
+-76.0,
+-112.0,
+-76.0
+],
+"pas": 1.0
+}
+},
+"territoires": [
+{
+"id": 1,
+"nom": "ACA, territoire cortical",
+"cote": "G",
+"tronc": "ACA",
+"source": "JHU",
+"ml": 183.1
+},
+{
+"id": 2,
+"nom": "ACA, territoire cortical",
+"cote": "D",
+"tronc": "ACA",
+"source": "JHU",
+"ml": 181.3
+},
+{
+"id": 3,
+"nom": "Lenticulo-striées médiales",
+"cote": "G",
+"tronc": "ACA",
+"source": "JHU",
+"ml": 9.6
+},
+{
+"id": 4,
+"nom": "Lenticulo-striées médiales",
+"cote": "D",
+"tronc": "ACA",
+"source": "JHU",
+"ml": 9.3
+},
+{
+"id": 5,
+"nom": "Lenticulo-striées latérales",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU moins ChA",
+"ml": 24.0
+},
+{
+"id": 6,
+"nom": "Lenticulo-striées latérales",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU moins ChA",
+"ml": 23.1
+},
+{
+"id": 7,
+"nom": "ACM frontale",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 136.3
+},
+{
+"id": 8,
+"nom": "ACM frontale",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 149.7
+},
+{
+"id": 9,
+"nom": "ACM pariétale",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 91.2
+},
+{
+"id": 10,
+"nom": "ACM pariétale",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 97.7
+},
+{
+"id": 11,
+"nom": "ACM temporale",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU moins ChA",
+"ml": 122.8
+},
+{
+"id": 12,
+"nom": "ACM temporale",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU moins ChA",
+"ml": 128.2
+},
+{
+"id": 13,
+"nom": "ACM occipitale",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 31.6
+},
+{
+"id": 14,
+"nom": "ACM occipitale",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 31.2
+},
+{
+"id": 15,
+"nom": "ACM insulaire",
+"cote": "G",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 14.9
+},
+{
+"id": 16,
+"nom": "ACM insulaire",
+"cote": "D",
+"tronc": "ACM",
+"source": "JHU",
+"ml": 14.5
+},
+{
+"id": 17,
+"nom": "ACP temporale",
+"cote": "G",
+"tronc": "ACP",
+"source": "JHU moins ChA",
+"ml": 20.7
+},
+{
+"id": 18,
+"nom": "ACP temporale",
+"cote": "D",
+"tronc": "ACP",
+"source": "JHU moins ChA",
+"ml": 19.5
+},
+{
+"id": 19,
+"nom": "ACP occipitale",
+"cote": "G",
+"tronc": "ACP",
+"source": "JHU",
+"ml": 110.0
+},
+{
+"id": 20,
+"nom": "ACP occipitale",
+"cote": "D",
+"tronc": "ACP",
+"source": "JHU",
+"ml": 104.0
+},
+{
+"id": 21,
+"nom": "Thalamus et mésencéphale : perforantes et choroïdiennes postérieures",
+"cote": "G",
+"tronc": "ACP",
+"source": "JHU moins ChA",
+"ml": 18.9
+},
+{
+"id": 22,
+"nom": "Thalamus et mésencéphale : perforantes et choroïdiennes postérieures",
+"cote": "D",
+"tronc": "ACP",
+"source": "JHU moins ChA",
+"ml": 19.9
+},
+{
+"id": 23,
+"nom": "Hippocampe et temporal mésial",
+"cote": "G",
+"tronc": "ACP",
+"source": "JHU renommé, moins ChA",
+"ml": 6.4
+},
+{
+"id": 24,
+"nom": "Hippocampe et temporal mésial",
+"cote": "D",
+"tronc": "ACP",
+"source": "JHU renommé, moins ChA",
+"ml": 6.5
+},
+{
+"id": 25,
+"nom": "Tronc cérébral : perforantes vertébro-basilaires",
+"cote": "G",
+"tronc": "VB",
+"source": "JHU renommé",
+"ml": 14.7
+},
+{
+"id": 26,
+"nom": "Tronc cérébral : perforantes vertébro-basilaires",
+"cote": "D",
+"tronc": "VB",
+"source": "JHU renommé",
+"ml": 15.5
+},
+{
+"id": 27,
+"nom": "Cérébelleuse supérieure (ACS/SCA)",
+"cote": "G",
+"tronc": "VB",
+"source": "JHU",
+"ml": 35.7
+},
+{
+"id": 28,
+"nom": "Cérébelleuse supérieure (ACS/SCA)",
+"cote": "D",
+"tronc": "VB",
+"source": "JHU",
+"ml": 36.1
+},
+{
+"id": 29,
+"nom": "PICA",
+"cote": "G",
+"tronc": "VB",
+"source": "Hartkamp 2013 (ASL), incorporé",
+"ml": 54.3
+},
+{
+"id": 30,
+"nom": "PICA",
+"cote": "D",
+"tronc": "VB",
+"source": "Hartkamp 2013 (ASL), incorporé",
+"ml": 56.9
+},
+{
+"id": 31,
+"nom": "Ventricule latéral",
+"cote": "G",
+"tronc": "LCS",
+"source": "JHU",
+"ml": 13.2
+},
+{
+"id": 32,
+"nom": "Ventricule latéral",
+"cote": "D",
+"tronc": "LCS",
+"source": "JHU",
+"ml": 10.4
+},
+{
+"id": 33,
+"nom": "Choroïdienne antérieure",
+"cote": "G",
+"tronc": "ACI",
+"source": "Antoniello 2023 (infarctus), incorporé",
+"ml": 6.8
+},
+{
+"id": 34,
+"nom": "Choroïdienne antérieure",
+"cote": "D",
+"tronc": "ACI",
+"source": "Antoniello 2023 (infarctus), incorporé",
+"ml": 6.8
+},
+{
+"id": 35,
+"nom": "AICA",
+"cote": "G",
+"tronc": "VB",
+"source": "inférieur JHU moins PICA Hartkamp",
+"ml": 12.7
+},
+{
+"id": 36,
+"nom": "AICA",
+"cote": "D",
+"tronc": "VB",
+"source": "inférieur JHU moins PICA Hartkamp",
+"ml": 11.9
+}
+],
+"arteres": [
+{
+"id": 1,
+"nom": "Tronc basilaire",
+"cote": "",
+"abr": "BA"
+},
+{
+"id": 2,
+"nom": "Cérébrale postérieure P1-P2",
+"cote": "D",
+"abr": "P1P2"
+},
+{
+"id": 3,
+"nom": "Cérébrale postérieure P1-P2",
+"cote": "G",
+"abr": "P1P2"
+},
+{
+"id": 4,
+"nom": "Carotide interne C6-C7",
+"cote": "D",
+"abr": "ICA-C6-C7"
+},
+{
+"id": 5,
+"nom": "Cérébrale moyenne M1",
+"cote": "D",
+"abr": "M1"
+},
+{
+"id": 6,
+"nom": "Carotide interne C6-C7",
+"cote": "G",
+"abr": "ICA-C6-C7"
+},
+{
+"id": 7,
+"nom": "Cérébrale moyenne M1",
+"cote": "G",
+"abr": "M1"
+},
+{
+"id": 9,
+"nom": "Communicante postérieure",
+"cote": "G",
+"abr": "Pcom"
+},
+{
+"id": 10,
+"nom": "Communicante antérieure",
+"cote": "",
+"abr": "Acom"
+},
+{
+"id": 11,
+"nom": "Cérébrale antérieure A1-A2",
+"cote": "D",
+"abr": "A1A2"
+},
+{
+"id": 12,
+"nom": "Cérébrale antérieure A1-A2",
+"cote": "G",
+"abr": "A1A2"
+},
+{
+"id": 13,
+"nom": "Cérébrale antérieure A3",
+"cote": "D",
+"abr": "A3"
+},
+{
+"id": 14,
+"nom": "Cérébrale antérieure A3",
+"cote": "G",
+"abr": "A3"
+},
+{
+"id": 17,
+"nom": "Cérébrale moyenne M2",
+"cote": "D",
+"abr": "M2"
+},
+{
+"id": 18,
+"nom": "Cérébrale moyenne M3",
+"cote": "D",
+"abr": "M3"
+},
+{
+"id": 19,
+"nom": "Cérébrale moyenne M2",
+"cote": "G",
+"abr": "M2"
+},
+{
+"id": 20,
+"nom": "Cérébrale moyenne M3",
+"cote": "G",
+"abr": "M3"
+},
+{
+"id": 21,
+"nom": "Cérébrale postérieure P3-P4",
+"cote": "D",
+"abr": "P3P4"
+},
+{
+"id": 22,
+"nom": "Cérébrale postérieure P3-P4",
+"cote": "G",
+"abr": "P3P4"
+},
+{
+"id": 23,
+"nom": "Vertébrale",
+"cote": "D",
+"abr": "VA"
+},
+{
+"id": 24,
+"nom": "Vertébrale",
+"cote": "G",
+"abr": "VA"
+},
+{
+"id": 25,
+"nom": "Cérébelleuse supérieure (SCA)",
+"cote": "D",
+"abr": "SCA"
+},
+{
+"id": 26,
+"nom": "Cérébelleuse supérieure (SCA)",
+"cote": "G",
+"abr": "SCA"
+},
+{
+"id": 27,
+"nom": "Cérébelleuse antéro-inférieure (AICA)",
+"cote": "D",
+"abr": "AICA"
+},
+{
+"id": 28,
+"nom": "Cérébelleuse antéro-inférieure (AICA)",
+"cote": "G",
+"abr": "AICA"
+},
+{
+"id": 29,
+"nom": "Cérébelleuse postéro-inférieure (PICA)",
+"cote": "D",
+"abr": "PICA"
+},
+{
+"id": 30,
+"nom": "Cérébelleuse postéro-inférieure (PICA)",
+"cote": "G",
+"abr": "PICA"
+},
+{
+"id": 31,
+"nom": "Choroïdienne antérieure",
+"cote": "D",
+"abr": "AChA"
+},
+{
+"id": 32,
+"nom": "Choroïdienne antérieure",
+"cote": "G",
+"abr": "AChA"
+},
+{
+"id": 33,
+"nom": "Ophtalmique",
+"cote": "D",
+"abr": "OA"
+},
+{
+"id": 34,
+"nom": "Ophtalmique",
+"cote": "G",
+"abr": "OA"
+},
+{
+"id": 35,
+"nom": "Carotide interne C1-C5",
+"cote": "D",
+"abr": "ICA-C1-C5"
+},
+{
+"id": 36,
+"nom": "Carotide interne C1-C5",
+"cote": "G",
+"abr": "ICA-C1-C5"
+}
+],
+"octets": {
+"surfaces_territoires.json": 4315165,
+"surfaces_arteres.json": 2760883,
+"surfaces_regions.json": 7165078,
+"faisceaux_3d.json": 1535527
+},
+"regions": 106,
+"faisceaux": 48,
+"lesions": 100,
+"scenarios": 35
+}
