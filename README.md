@@ -4,6 +4,8 @@
 
 **EN.** Interactive 3D atlas for teaching stroke neuroanatomy and neuroimaging: T1 and diffusion MRI, arteries, arterial territories, functional regions, white matter tracts, 100 example lesions and 35 clinical scenarios. French and English interface.
 
+**App : https://nicoborderies.github.io/atlas-avc-3d/**
+
 ## Usage / Use
 
 **FR.** Réservé à un usage académique et non commercial (enseignement, formation, recherche). Ce n'est pas un dispositif médical : ne pas l'utiliser pour diagnostiquer ou traiter un patient. Fourni sans garantie. Chaque composant garde sa propre licence ; cet avis n'ajoute aucune restriction aux composants dont la licence est plus permissive, s'ils sont réutilisés séparément.
