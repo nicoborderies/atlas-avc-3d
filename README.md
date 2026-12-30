@@ -6,6 +6,8 @@
 
 **App : https://nicoborderies.github.io/atlas-avc-3d/**
 
+Dernière mise à jour / Last update: 2026-12-30
+
 ## Usage / Use
 
 **FR.** Réservé à un usage académique et non commercial (enseignement, formation, recherche). Ce n'est pas un dispositif médical : ne pas l'utiliser pour diagnostiquer ou traiter un patient. Fourni sans garantie. Chaque composant garde sa propre licence ; cet avis n'ajoute aucune restriction aux composants dont la licence est plus permissive, s'ils sont réutilisés séparément.
