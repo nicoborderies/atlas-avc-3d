@@ -1,8 +1,8 @@
 # Atlas vasculaire et fonctionnel / Vascular and functional brain atlas
 
-**FR.** Atlas 3D interactif pour l'enseignement de la neuroanatomie et de la neuro-imagerie de l'AVC : IRM T1 et diffusion, artères, territoires artériels, régions fonctionnelles, faisceaux, 100 exemples de lésions et 35 scénarios cliniques. Interface en français et en anglais.
+**FR.** Atlas 3D interactif pour l'enseignement de la neuroanatomie et de la neuro-imagerie de l'AVC : IRM T1 et diffusion, artères, territoires artériels, régions fonctionnelles, faisceaux, réseaux fonctionnels de repos, neurotransmetteurs (densité des récepteurs, voies), 100 exemples de lésions et 35 scénarios cliniques. Interface en français et en anglais.
 
-**EN.** Interactive 3D atlas for teaching stroke neuroanatomy and neuroimaging: T1 and diffusion MRI, arteries, arterial territories, functional regions, white matter tracts, 100 example lesions and 35 clinical scenarios. French and English interface.
+**EN.** Interactive 3D atlas for teaching stroke neuroanatomy and neuroimaging: T1 and diffusion MRI, arteries, arterial territories, functional regions, white matter tracts, resting-state networks, neurotransmitters (receptor density, pathways), 100 example lesions and 35 clinical scenarios. French and English interface.
 
 **App : https://nicoborderies.github.io/atlas-avc-3d/**
 
@@ -28,7 +28,14 @@ Site statique, sans compilation / Static site, no build step: `python3 -m http.s
 | idem, cervelet / cerebellum | Diedrichsen 2009 (doi:10.1016/j.neuroimage.2009.01.045), Diedrichsen 2011 (doi:10.1016/j.neuroimage.2010.10.035), modifié / modified | CC BY |
 | idem, noyaux des nerfs crâniens / cranial nerve nuclei | NextBrain (Casamitjana 2025, doi:10.1038/s41586-025-09708-2), doi:10.18112/openneuro.ds007677.v1.0.0, dérivé / derived | CC0 |
 | faisceaux_3d.json | HCP1065 (Yeh 2022, doi:10.1038/s41467-022-32595-4), Human Connectome Project (WU-Minn), modifié / modified | CC BY-SA 4.0 |
+| reseaux.json | Parcellisation / parcellation : Schaefer 2018 (doi:10.1093/cercor/bhx179), réseaux / networks : Yeo 2011 (doi:10.1152/jn.00338.2011). Copyright (c) 2016 Computational Brain Imaging Group (CBIG) | MIT |
+| idem, connectivité / connectivity | ENIGMA Toolbox (Larivière 2021, doi:10.1038/s41592-021-01186-4). Copyright (c) 2020, saratheriver. Dérivé de / derived from Human Connectome Project : "Data were provided [in part] by the Human Connectome Project, WU-Minn Consortium." | BSD 3-Clause ; WU-Minn HCP Open Access Data Use Terms |
+| idem, nœuds sous-corticaux / subcortical nodes | HCPex v1.1 (Huang 2022, ci-dessus / above) | GPL-3.0 |
+| reseaux.json, lesions.json : cervelet / cerebellum | Buckner 2011 (doi:10.1152/jn.00339.2011), collection DiedrichsenLab/cerebellar_atlases, modifié / modified | CC BY |
+| nt_*.png, neurotransmetteurs.json (cartes / maps) | TEP / PET : Hansen 2022 (doi:10.1038/s41593-022-01186-3), github.com/netneurolab/hansen_receptors, une étude par traceur citée dans l'app / one study per tracer cited in the app. Modifié / modified : MNI 2009c, 2 mm, 8 bits | CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| idem, noyaux d'origine / nuclei of origin | Centres publiés par / centres published by Hansen 2024 (doi:10.1038/s41593-024-01787-0 ; Brainstem Navigator) ; HCPex | citation des sources / cite the sources |
+| voies_3d.json | Sélection de fibres issue des tractographies du BCBToolkit / fibre selection from the BCBToolkit tractographies (Foulon 2018, doi:10.1093/gigascience/giy004), 35 sujets / subjects. Méthode adaptée d'Alves 2025 / method adapted from Alves 2025 (doi:10.1038/s41467-025-57680-2) ; ses cartes ont servi au tri et ne sont pas redistribuées / its maps were used for selection and are not redistributed | Aucune licence de réutilisation associée ; utilisées avec l'accord des auteurs, à contacter pour toute réutilisation / no reuse licence attached; used with the authors' agreement, contact them for any reuse |
 | lesions.json, lesions/ | SOOP (Absher 2024, doi:10.1038/s41597-024-03667-5), doi:10.18112/openneuro.ds004889.v1.1.2, recalé / registered | CC0 |
 | three.min.js | three.js r160 | MIT (LICENSE-three.txt) |
 
-Les références des fiches et des scénarios sont dans regions.json, faisceaux.json et scenarios.json (PMID ou DOI). / References for the cards and scenarios are in regions.json, faisceaux.json and scenarios.json (PMID or DOI).
+Les références des fiches et des scénarios sont dans regions.json, faisceaux.json, reseaux.json, neurotransmetteurs.json et scenarios.json (PMID ou DOI). / References for the cards and scenarios are in regions.json, faisceaux.json, reseaux.json, neurotransmetteurs.json and scenarios.json (PMID or DOI).

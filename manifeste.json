@@ -95,6 +95,182 @@
 -76.0
 ],
 "pas": 1.0
+},
+"nt_comp": {
+"fichier": "nt_comp.png",
+"octets": 35436,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_d1": {
+"fichier": "nt_d1.png",
+"octets": 135504,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_d2": {
+"fichier": "nt_d2.png",
+"octets": 107493,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_net": {
+"fichier": "nt_net.png",
+"octets": 95142,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_a4b2": {
+"fichier": "nt_a4b2.png",
+"octets": 164716,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_m1": {
+"fichier": "nt_m1.png",
+"octets": 160546,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_5ht1a": {
+"fichier": "nt_5ht1a.png",
+"octets": 157612,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_5ht1b": {
+"fichier": "nt_5ht1b.png",
+"octets": 163795,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_5ht2a": {
+"fichier": "nt_5ht2a.png",
+"octets": 160858,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_5ht4": {
+"fichier": "nt_5ht4.png",
+"octets": 137928,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
+},
+"nt_5ht6": {
+"fichier": "nt_5ht6.png",
+"octets": 146927,
+"dim": [
+77,
+95,
+82
+],
+"colonnes": 11,
+"origine": [
+-75.5,
+-111.5,
+-75.5
+],
+"pas": 2.0
 }
 },
 "territoires": [
@@ -596,5 +772,7 @@
 "regions": 106,
 "faisceaux": 48,
 "lesions": 100,
-"scenarios": 35
+"scenarios": 35,
+"reseaux": 8,
+"neurotransmetteurs": 19
 }
