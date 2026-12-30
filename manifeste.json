@@ -34,7 +34,7 @@
 },
 "territoires": {
 "fichier": "territoires.png",
-"octets": 111053,
+"octets": 111005,
 "dim": [
 153,
 190,
@@ -311,16 +311,16 @@
 "nom": "Cérébelleuse supérieure (ACS/SCA)",
 "cote": "G",
 "tronc": "VB",
-"source": "JHU",
-"ml": 35.7
+"source": "JHU moins moitié inférieure du pédoncule cérébelleux moyen",
+"ml": 34.7
 },
 {
 "id": 28,
 "nom": "Cérébelleuse supérieure (ACS/SCA)",
 "cote": "D",
 "tronc": "VB",
-"source": "JHU",
-"ml": 36.1
+"source": "JHU moins moitié inférieure du pédoncule cérébelleux moyen",
+"ml": 34.1
 },
 {
 "id": 29,
@@ -375,16 +375,16 @@
 "nom": "AICA",
 "cote": "G",
 "tronc": "VB",
-"source": "inférieur JHU moins PICA Hartkamp",
-"ml": 12.7
+"source": "inférieur JHU moins PICA Hartkamp, plus moitié inférieure du pédoncule cérébelleux moyen",
+"ml": 13.7
 },
 {
 "id": 36,
 "nom": "AICA",
 "cote": "D",
 "tronc": "VB",
-"source": "inférieur JHU moins PICA Hartkamp",
-"ml": 11.9
+"source": "inférieur JHU moins PICA Hartkamp, plus moitié inférieure du pédoncule cérébelleux moyen",
+"ml": 13.8
 }
 ],
 "arteres": [
@@ -588,7 +588,7 @@
 }
 ],
 "octets": {
-"surfaces_territoires.json": 4315165,
+"surfaces_territoires.json": 4320043,
 "surfaces_arteres.json": 2760883,
 "surfaces_regions.json": 7165078,
 "faisceaux_3d.json": 1535527
